@@ -1538,5 +1538,225 @@
       "status": "publish",
       "notes": "Ticketed $30, all ages; venue confirms doors at 18:00. A ticket listing says the show begins 18:30, but official finish and attendance are unpublished. Driver estimate: low-moderate, target 20:30–21:45 if already in the Spark/Tuning Fork precinct. Rain may increase rideshare share. Checked 5 Nov 2026 08:30 NZDT."
     }
+  },
+  {
+    "source_name": "Auckland Philharmonia",
+    "source_url": "https://aucklandphil.nz/concert/tunes-4-tamariki-kirihimete-1/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Tunes 4 Tamariki: Kirihimete",
+      "category": "concert",
+      "venue_name": "Great Hall, Auckland Town Hall",
+      "venue_address": "301–317 Queen Street, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-11-28",
+      "start_time": "10:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Auckland Philharmonia",
+      "source_url": "https://aucklandphil.nz/concert/tunes-4-tamariki-kirihimete-1/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Auckland Philharmonia",
+    "source_url": "https://aucklandphil.nz/concert/tunes-4-tamariki-kirihimete-1/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Tunes 4 Tamariki: Kirihimete",
+      "category": "concert",
+      "venue_name": "Great Hall, Auckland Town Hall",
+      "venue_address": "301–317 Queen Street, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-11-28",
+      "start_time": "11:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Auckland Philharmonia",
+      "source_url": "https://aucklandphil.nz/concert/tunes-4-tamariki-kirihimete-1/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Auckland Thoroughbred Racing",
+    "source_url": "https://www.aucklandracing.co.nz/racedays/cure-kids-raceday/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Cure Kids Raceday",
+      "category": "racing",
+      "venue_name": "Ellerslie Racecourse",
+      "venue_address": "100 Ascot Avenue, Remuera, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-11-28",
+      "start_time": "12:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Auckland Thoroughbred Racing",
+      "source_url": "https://www.aucklandracing.co.nz/racedays/cure-kids-raceday/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Listed time is the first race."
+    }
+  },
+  {
+    "source_name": "National Youth Theatre",
+    "source_url": "https://nyt.co.nz/programmes/diary-of-a-wimpy-kid-2026",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Diary of a Wimpy Kid – The Musical",
+      "category": "show",
+      "venue_name": "Kiri Te Kanawa Theatre, Aotea Centre",
+      "venue_address": "50 Mayoral Drive, Auckland CBD, Auckland 1010",
+      "area": "Auckland Central",
+      "start_date": "2026-11-28",
+      "start_time": "13:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "National Youth Theatre",
+      "source_url": "https://nyt.co.nz/programmes/diary-of-a-wimpy-kid-2026",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Destination Orewa Beach",
+    "source_url": "https://orewabeach.co.nz/santa-parade/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Orewa New World Santa Parade",
+      "category": "other",
+      "venue_name": "Hibiscus Coast Highway, Ōrewa",
+      "venue_address": "",
+      "area": "North Auckland",
+      "start_date": "2026-11-28",
+      "start_time": "16:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Destination Orewa Beach",
+      "source_url": "https://orewabeach.co.nz/santa-parade/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Scheduled start at Florence Avenue. Rain date 29 November."
+    }
+  },
+  {
+    "source_name": "National Youth Theatre",
+    "source_url": "https://nyt.co.nz/programmes/diary-of-a-wimpy-kid-2026",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Diary of a Wimpy Kid – The Musical",
+      "category": "show",
+      "venue_name": "Kiri Te Kanawa Theatre, Aotea Centre",
+      "venue_address": "50 Mayoral Drive, Auckland CBD, Auckland 1010",
+      "area": "Auckland Central",
+      "start_date": "2026-11-28",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "National Youth Theatre",
+      "source_url": "https://nyt.co.nz/programmes/diary-of-a-wimpy-kid-2026",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/aldous-harding-tickets/artist/2113180",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Aldous Harding – Train on the Island",
+      "category": "concert",
+      "venue_name": "Te Paepae Theatre, NZICC",
+      "venue_address": "",
+      "area": "Auckland Central",
+      "start_date": "2026-11-28",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/aldous-harding-tickets/artist/2113180",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/thaiboy-digital-tickets/artist/2222677",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Thaiboy Digital",
+      "category": "concert",
+      "venue_name": "The Studio",
+      "venue_address": "",
+      "area": "Auckland Central",
+      "start_date": "2026-11-28",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/thaiboy-digital-tickets/artist/2222677",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Spark Arena",
+    "source_url": "https://www.sparkarena.co.nz/all-events/dermot-kennedy-tickets-ae1002279",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Dermot Kennedy – The Weight of the Woods Tour",
+      "category": "concert",
+      "venue_name": "Spark Arena",
+      "venue_address": "42 Mahuhu Crescent, Parnell, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-11-28",
+      "start_time": "20:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Spark Arena",
+      "source_url": "https://www.sparkarena.co.nz/all-events/dermot-kennedy-tickets-ae1002279",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Doors 19:00. Event starts 20:00."
+    }
+  },
+  {
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/y%C4%ABn-y%C4%ABn-new-zealand-tour-auckland/195840",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "YĪN YĪN – New Zealand Tour",
+      "category": "concert",
+      "venue_name": "The Tuning Fork",
+      "venue_address": "42 Mahuhu Crescent, Parnell, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-11-28",
+      "start_time": "20:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://www.moshtix.co.nz/v2/event/y%C4%ABn-y%C4%ABn-new-zealand-tour-auckland/195840",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
   }
 ]
