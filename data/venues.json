@@ -578,5 +578,35 @@
     "area": "central",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "hibiscus-coast-highway-o-rewa",
+    "name": "Hibiscus Coast Highway, Ōrewa",
+    "address": null,
+    "lat": null,
+    "lng": null,
+    "area": "north",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "te-paepae-theatre-nzicc",
+    "name": "Te Paepae Theatre, NZICC",
+    "address": null,
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "the-studio",
+    "name": "The Studio",
+    "address": null,
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
   }
 ]

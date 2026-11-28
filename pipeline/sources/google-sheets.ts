@@ -36,7 +36,7 @@ export function parseGoogleSheetCsv(csv: string): RawEvent[] {
       const startAt = localAucklandTime(row.start_date, row.start_time);
       const endAt = row.end_date && row.end_time ? localAucklandTime(row.end_date, row.end_time) : undefined;
       return {
-        sourceId: row.event_id || `${row.title}|${row.venue_name}|${row.start_date}`,
+        sourceId: row.event_id || `${row.title}|${row.venue_name}|${row.start_date}|${row.start_time}`,
         title: row.title,
         category,
         venueName: row.venue_name,

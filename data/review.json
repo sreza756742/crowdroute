@@ -1430,6 +1430,94 @@
     }
   },
   {
+    "source_name": "Auckland Live",
+    "source_url": "https://www.aucklandlive.co.nz/show/dan-and-phil-hard-launch-world-tour",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Dan and Phil – Hard Launch World Tour",
+      "category": "show",
+      "venue_name": "Kiri Te Kanawa Theatre, Aotea Centre",
+      "venue_address": "50 Mayoral Drive, Auckland CBD, Auckland 1010",
+      "area": "Auckland Central",
+      "start_date": "2026-11-11",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Auckland Live",
+      "source_url": "https://www.aucklandlive.co.nz/show/dan-and-phil-hard-launch-world-tour",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Ticketed $68.60–$413.90; venue capacity over 2,100 seats, not attendance. Finish and ticket sales status unconfirmed. Driver estimate: medium-high, target 21:30–22:40; overlaps The Civic exit. Showers may lift rideshare share. Taxis may use the council carpark beside The Civic entrance off Mayoral Drive. Checked 4 Nov 2026 21:34 NZDT."
+    }
+  },
+  {
+    "source_name": "Auckland Council / OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/10/jesus-christ-superstar/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Jesus Christ Superstar",
+      "category": "show",
+      "venue_name": "The Civic",
+      "venue_address": "269–287 Queen Street, corner Wellesley Street, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-11-11",
+      "start_time": "19:30",
+      "end_date": "2026-11-11",
+      "end_time": "22:00",
+      "source_name": "Auckland Council / OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/10/jesus-christ-superstar/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Paid from $70.86; advertised 19:30–22:00. Venue capacity 2,378, not actual attendance. Driver estimate: medium-high, target 21:35–22:20; overlaps Dan and Phil at Aotea Centre. Showers may increase short CBD rides. Checked 4 Nov 2026 21:34 NZDT."
+    }
+  },
+  {
+    "source_name": "Studio The Venue",
+    "source_url": "https://studiovenue.co.nz/events-calendar/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Silva Bumpa",
+      "category": "concert",
+      "venue_name": "Studio The Venue",
+      "venue_address": "340 Karangahape Road, Auckland Central, Auckland 1010",
+      "area": "Auckland Central",
+      "start_date": "2026-11-11",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Studio The Venue",
+      "source_url": "https://studiovenue.co.nz/events-calendar/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Ticketed club show; venue calendar confirms 19:00 start. Attendance and official finish unpublished. A secondary listing advertises activity to 00:00 on Thu 12 Nov. Driver estimate: medium, target 23:15 Wed 11–00:15 Thu 12 Nov within the K Road cluster. Checked 4 Nov 2026 21:34 NZDT."
+    }
+  },
+  {
+    "source_name": "Auckland Night Markets",
+    "source_url": "https://www.aucklandnightmarkets.co.nz/locations",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Botany Night Market",
+      "category": "other",
+      "venue_name": "Botany Town Centre, under Hoyts",
+      "venue_address": "588 Chapel Road, East Tāmaki, Auckland",
+      "area": "East Auckland",
+      "start_date": "2026-11-11",
+      "start_time": "17:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Auckland Night Markets",
+      "source_url": "https://www.aucklandnightmarkets.co.nz/locations",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Free weekly market; organiser lists 17:00–late. East Auckland Tourism advertises 17:00–23:00; official finish remains unconfirmed, so end fields are blank. Attendance unpublished; stallholder allocation is listed full. Driver estimate: low-moderate, target 20:30–23:00 only if already east. Avoid empty-running from West Auckland. Checked 4 Nov 2026 21:34 NZDT."
+    }
+  },
+  {
     "source_name": "The Tuning Fork",
     "source_url": "https://www.tuningfork.co.nz/all-events/kings-college-kickback-session-25-tickets-ae1679841",
     "reason": "Start date outside the eight-day window",

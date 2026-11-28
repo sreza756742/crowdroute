@@ -75,8 +75,7 @@ export function processRawEvents(rawEvents: RawEvent[], venues: Venue[], now = n
       review.push({ source_name: raw.sourceName, source_url: sourceUrl, reason: 'Confidence below 0.7 after enrichment', raw: raw.raw });
       continue;
     }
-    const date = eventDate;
-    const dedupeKey = `${normalise(title)}|${venue.id}|${date}`;
+    const dedupeKey = `${normalise(title)}|${venue.id}|${startAt}`;
     const event = eventSchema.parse({
       id: createHash('sha256').update(`${raw.sourceName}:${raw.sourceId}`).digest('hex').slice(0, 16),
       title,

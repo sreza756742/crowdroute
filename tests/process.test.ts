@@ -23,6 +23,12 @@ describe('event processing', () => {
     );
     expect(result.events).toHaveLength(1); expect(result.events[0].end_time_source).toBe('reported');
   });
+  it('keeps separate performances on the same day', () => {
+    const later = { ...valid, sourceId: '2', startAt: '2026-11-04T08:00:00Z' };
+    const result = processRawEvents([valid, later], [venue], new Date('2026-11-03T00:00:00Z'));
+    expect(result.events).toHaveLength(2);
+    expect(new Set(result.events.map(event => event.id)).size).toBe(2);
+  });
   it('accepts one unambiguous fuzzy venue match and reduces confidence', () => {
     const result = processRawEvents([{ ...valid, venueName: 'Test Arena Auckland' }], [venue], new Date('2026-11-03T00:00:00Z'));
     expect(result.events[0]).toMatchObject({ venue_id: 'arena', confidence: .75 });
