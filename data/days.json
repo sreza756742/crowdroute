@@ -46,22 +46,22 @@
   },
   {
     "date": "2026-12-05",
-    "rating": "busy",
-    "score": 9,
+    "rating": "very_busy",
+    "score": 17.02,
     "top_event_ids": [
-      "62044fdd44789f70",
-      "f04f39983b164182",
-      "f303ca636623b650"
+      "47a1d338ae20abce",
+      "6f3531c3513a273e",
+      "62044fdd44789f70"
     ]
   },
   {
     "date": "2026-12-06",
     "rating": "quiet",
-    "score": 5.25,
+    "score": 6.26,
     "top_event_ids": [
+      "8f4cf58befcbbe30",
       "68e3ec6669cae11e",
-      "a02c2e00f9a7d3e0",
-      "f636c4cda486c0c8"
+      "a02c2e00f9a7d3e0"
     ]
   },
   {
