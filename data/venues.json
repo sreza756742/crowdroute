@@ -618,5 +618,35 @@
     "area": "central",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "the-bunker-devonport-folk-club",
+    "name": "The Bunker, Devonport Folk Club",
+    "address": null,
+    "lat": null,
+    "lng": null,
+    "area": "north",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "double-whammy",
+    "name": "Double Whammy",
+    "address": "183 Karangahape Road, Auckland",
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "whammy-bar",
+    "name": "Whammy Bar",
+    "address": "183 Karangahape Road, Auckland",
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
   }
 ]

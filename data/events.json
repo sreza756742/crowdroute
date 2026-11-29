@@ -1,48 +1,18 @@
 [
   {
-    "id": "e6786658dbfc8fbc",
-    "title": "Farmers Santa Parade",
-    "category": "other",
-    "venue_id": "auckland-city-centre",
-    "start_at": "2026-11-29T00:00:00.000Z",
-    "est_end_at": "2026-11-29T02:00:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "Auckland Farmers Santa Parade",
-    "source_url": "https://santaparade.co.nz/parade-info/",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2026-11-28T22:39:36.241Z",
-    "dedupe_key": "farmers santa parade|auckland-city-centre|2026-11-29T00:00:00.000Z"
-  },
-  {
-    "id": "c04b72ed56bc803e",
-    "title": "Diary of a Wimpy Kid – The Musical",
-    "category": "show",
-    "venue_id": "kiri-te-kanawa-theatre-aotea-centre",
-    "start_at": "2026-11-29T03:00:00.000Z",
-    "est_end_at": "2026-11-29T05:30:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "National Youth Theatre",
-    "source_url": "https://nyt.co.nz/programmes/diary-of-a-wimpy-kid-2026",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2026-11-28T22:39:36.241Z",
-    "dedupe_key": "diary of a wimpy kid the musical|kiri-te-kanawa-theatre-aotea-centre|2026-11-29T03:00:00.000Z"
-  },
-  {
-    "id": "0059e375b0f13e6d",
-    "title": "Joost Klein",
+    "id": "a9896ca1cda42c50",
+    "title": "The AGM",
     "category": "concert",
-    "venue_id": "te-paepae-theatre-nzicc",
-    "start_at": "2026-11-29T06:00:00.000Z",
-    "est_end_at": "2026-11-29T09:00:00.000Z",
+    "venue_id": "the-bunker-devonport-folk-club",
+    "start_at": "2026-11-30T07:00:00.000Z",
+    "est_end_at": "2026-11-30T10:00:00.000Z",
     "end_time_source": "estimated",
     "crowd_band": "unknown",
-    "source_name": "Ticketmaster",
-    "source_url": "https://www.ticketmaster.co.nz/joost-klein-auckland-29-11-2026/event/2400639FD26E2311",
+    "source_name": "Undertheradar",
+    "source_url": "https://www.undertheradar.co.nz/gig/105165/The-AGM.utr",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-11-28T22:39:36.241Z",
-    "dedupe_key": "joost klein|te-paepae-theatre-nzicc|2026-11-29T06:00:00.000Z"
+    "updated_at": "2026-11-29T11:15:56.398Z",
+    "dedupe_key": "the agm|the-bunker-devonport-folk-club|2026-11-30T07:00:00.000Z"
   },
   {
     "id": "f5b1a588e9a1da66",
@@ -56,8 +26,38 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-11-28T22:39:36.241Z",
+    "updated_at": "2026-11-29T11:15:56.398Z",
     "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-01T06:00:00.000Z"
+  },
+  {
+    "id": "b33618bb8e43136d",
+    "title": "Boyz II Men",
+    "category": "concert",
+    "venue_id": "spark-arena",
+    "start_at": "2026-12-01T06:00:00.000Z",
+    "est_end_at": "2026-12-01T09:00:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Spark Arena",
+    "source_url": "https://www.sparkarena.co.nz/all-events/boyz-ii-men-tickets-ae3769",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-11-29T11:15:56.398Z",
+    "dedupe_key": "boyz ii men|spark-arena|2026-12-01T06:00:00.000Z"
+  },
+  {
+    "id": "d2651317f7074742",
+    "title": "Courtney Marie Andrews + Hina",
+    "category": "concert",
+    "venue_id": "double-whammy",
+    "start_at": "2026-12-01T06:30:00.000Z",
+    "est_end_at": "2026-12-01T09:30:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/courtney-marie-andrews-hina/201118",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-11-29T11:15:56.398Z",
+    "dedupe_key": "courtney marie andrews hina|double-whammy|2026-12-01T06:30:00.000Z"
   },
   {
     "id": "5eac9870530c12df",
@@ -71,8 +71,23 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-11-28T22:39:36.241Z",
+    "updated_at": "2026-11-29T11:15:56.398Z",
     "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-02T06:00:00.000Z"
+  },
+  {
+    "id": "11ac24703ad424c6",
+    "title": "Allegra Krieger + Mali Mali",
+    "category": "concert",
+    "venue_id": "whammy-bar",
+    "start_at": "2026-12-02T06:30:00.000Z",
+    "est_end_at": "2026-12-02T09:30:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/allegra-krieger-mali-mali/201119",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-11-29T11:15:56.398Z",
+    "dedupe_key": "allegra krieger mali mali|whammy-bar|2026-12-02T06:30:00.000Z"
   },
   {
     "id": "4b3e3e5d1c08f868",
@@ -86,8 +101,23 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-11-28T22:39:36.241Z",
+    "updated_at": "2026-11-29T11:15:56.398Z",
     "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-03T06:00:00.000Z"
+  },
+  {
+    "id": "256e6aaa475d22b3",
+    "title": "The Sleeping Beauty – Royal New Zealand Ballet",
+    "category": "show",
+    "venue_id": "kiri-te-kanawa-theatre-aotea-centre",
+    "start_at": "2026-12-03T06:30:00.000Z",
+    "est_end_at": "2026-12-03T09:00:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-11-29T11:15:56.398Z",
+    "dedupe_key": "the sleeping beauty royal new zealand ballet|kiri-te-kanawa-theatre-aotea-centre|2026-12-03T06:30:00.000Z"
   },
   {
     "id": "5dc1133ba8b2a515",
@@ -101,8 +131,38 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-11-28T22:39:36.241Z",
+    "updated_at": "2026-11-29T11:15:56.398Z",
     "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-04T06:00:00.000Z"
+  },
+  {
+    "id": "ea29719c8eda615c",
+    "title": "The Sleeping Beauty – Royal New Zealand Ballet",
+    "category": "show",
+    "venue_id": "kiri-te-kanawa-theatre-aotea-centre",
+    "start_at": "2026-12-04T06:30:00.000Z",
+    "est_end_at": "2026-12-04T09:00:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-11-29T11:15:56.398Z",
+    "dedupe_key": "the sleeping beauty royal new zealand ballet|kiri-te-kanawa-theatre-aotea-centre|2026-12-04T06:30:00.000Z"
+  },
+  {
+    "id": "62044fdd44789f70",
+    "title": "The Sleeping Beauty – Royal New Zealand Ballet",
+    "category": "show",
+    "venue_id": "kiri-te-kanawa-theatre-aotea-centre",
+    "start_at": "2026-12-05T00:30:00.000Z",
+    "est_end_at": "2026-12-05T03:00:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-11-29T11:15:56.398Z",
+    "dedupe_key": "the sleeping beauty royal new zealand ballet|kiri-te-kanawa-theatre-aotea-centre|2026-12-05T00:30:00.000Z"
   },
   {
     "id": "f04f39983b164182",
@@ -116,7 +176,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-11-28T22:39:36.241Z",
+    "updated_at": "2026-11-29T11:15:56.398Z",
     "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-05T01:00:00.000Z"
   },
   {
@@ -131,8 +191,23 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-11-28T22:39:36.241Z",
+    "updated_at": "2026-11-29T11:15:56.398Z",
     "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-05T06:00:00.000Z"
+  },
+  {
+    "id": "11ae57da26e0da35",
+    "title": "The Sleeping Beauty – Royal New Zealand Ballet",
+    "category": "show",
+    "venue_id": "kiri-te-kanawa-theatre-aotea-centre",
+    "start_at": "2026-12-05T06:30:00.000Z",
+    "est_end_at": "2026-12-05T09:00:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-11-29T11:15:56.398Z",
+    "dedupe_key": "the sleeping beauty royal new zealand ballet|kiri-te-kanawa-theatre-aotea-centre|2026-12-05T06:30:00.000Z"
   },
   {
     "id": "68e3ec6669cae11e",
@@ -146,8 +221,23 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-11-28T22:39:36.241Z",
+    "updated_at": "2026-11-29T11:15:56.398Z",
     "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-06T00:00:00.000Z"
+  },
+  {
+    "id": "a02c2e00f9a7d3e0",
+    "title": "The Sleeping Beauty – Royal New Zealand Ballet",
+    "category": "show",
+    "venue_id": "kiri-te-kanawa-theatre-aotea-centre",
+    "start_at": "2026-12-06T00:30:00.000Z",
+    "est_end_at": "2026-12-06T03:00:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-11-29T11:15:56.398Z",
+    "dedupe_key": "the sleeping beauty royal new zealand ballet|kiri-te-kanawa-theatre-aotea-centre|2026-12-06T00:30:00.000Z"
   },
   {
     "id": "f636c4cda486c0c8",
@@ -161,7 +251,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-11-28T22:39:36.241Z",
+    "updated_at": "2026-11-29T11:15:56.398Z",
     "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-06T05:00:00.000Z"
   }
 ]

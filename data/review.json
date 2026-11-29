@@ -1758,5 +1758,71 @@
       "status": "publish",
       "notes": ""
     }
+  },
+  {
+    "source_name": "Auckland Farmers Santa Parade",
+    "source_url": "https://santaparade.co.nz/parade-info/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Farmers Santa Parade",
+      "category": "other",
+      "venue_name": "Auckland city centre",
+      "venue_address": "Queen Street, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-11-29",
+      "start_time": "13:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Auckland Farmers Santa Parade",
+      "source_url": "https://santaparade.co.nz/parade-info/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "National Youth Theatre",
+    "source_url": "https://nyt.co.nz/programmes/diary-of-a-wimpy-kid-2026",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Diary of a Wimpy Kid – The Musical",
+      "category": "show",
+      "venue_name": "Kiri Te Kanawa Theatre, Aotea Centre",
+      "venue_address": "50 Mayoral Drive, Auckland CBD",
+      "area": "Auckland Central",
+      "start_date": "2026-11-29",
+      "start_time": "16:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "National Youth Theatre",
+      "source_url": "https://nyt.co.nz/programmes/diary-of-a-wimpy-kid-2026",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/joost-klein-auckland-29-11-2026/event/2400639FD26E2311",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Joost Klein",
+      "category": "concert",
+      "venue_name": "Te Paepae Theatre, NZICC",
+      "venue_address": "",
+      "area": "Auckland Central",
+      "start_date": "2026-11-29",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/joost-klein-auckland-29-11-2026/event/2400639FD26E2311",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
   }
 ]
