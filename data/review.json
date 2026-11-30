@@ -1824,5 +1824,27 @@
       "status": "publish",
       "notes": ""
     }
+  },
+  {
+    "source_name": "Undertheradar",
+    "source_url": "https://www.undertheradar.co.nz/gig/105165/The-AGM.utr",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "The AGM",
+      "category": "concert",
+      "venue_name": "The Bunker, Devonport Folk Club",
+      "venue_address": "",
+      "area": "North Auckland",
+      "start_date": "2026-11-30",
+      "start_time": "20:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Undertheradar",
+      "source_url": "https://www.undertheradar.co.nz/gig/105165/The-AGM.utr",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
   }
 ]
