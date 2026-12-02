@@ -1826,6 +1826,50 @@
     }
   },
   {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "A Christmas Carol by Charles Dickens",
+      "category": "show",
+      "venue_name": "The Civic",
+      "venue_address": "Queen Street, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-01",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "A Christmas Carol by Charles Dickens",
+      "category": "show",
+      "venue_name": "The Civic",
+      "venue_address": "Queen Street, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-02",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Undertheradar",
     "source_url": "https://www.undertheradar.co.nz/gig/105165/The-AGM.utr",
     "reason": "Start date outside the eight-day window",
@@ -1842,6 +1886,72 @@
       "end_time": "",
       "source_name": "Undertheradar",
       "source_url": "https://www.undertheradar.co.nz/gig/105165/The-AGM.utr",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Spark Arena",
+    "source_url": "https://www.sparkarena.co.nz/all-events/boyz-ii-men-tickets-ae3769",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Boyz II Men",
+      "category": "concert",
+      "venue_name": "Spark Arena",
+      "venue_address": "42 Mahuhu Crescent, Parnell, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-01",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Spark Arena",
+      "source_url": "https://www.sparkarena.co.nz/all-events/boyz-ii-men-tickets-ae3769",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/courtney-marie-andrews-hina/201118",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Courtney Marie Andrews + Hina",
+      "category": "concert",
+      "venue_name": "Double Whammy",
+      "venue_address": "183 Karangahape Road, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-01",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://www.moshtix.co.nz/v2/event/courtney-marie-andrews-hina/201118",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/allegra-krieger-mali-mali/201119",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Allegra Krieger + Mali Mali",
+      "category": "concert",
+      "venue_name": "Whammy Bar",
+      "venue_address": "183 Karangahape Road, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-02",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://www.moshtix.co.nz/v2/event/allegra-krieger-mali-mali/201119",
       "crowd_band": "",
       "status": "publish",
       "notes": ""

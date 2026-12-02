@@ -1,80 +1,5 @@
 [
   {
-    "id": "f5b1a588e9a1da66",
-    "title": "A Christmas Carol by Charles Dickens",
-    "category": "show",
-    "venue_id": "the-civic",
-    "start_at": "2026-12-01T06:00:00.000Z",
-    "est_end_at": "2026-12-01T08:30:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "Ticketmaster",
-    "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
-    "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-01T06:00:00.000Z"
-  },
-  {
-    "id": "b33618bb8e43136d",
-    "title": "Boyz II Men",
-    "category": "concert",
-    "venue_id": "spark-arena",
-    "start_at": "2026-12-01T06:00:00.000Z",
-    "est_end_at": "2026-12-01T09:00:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "Spark Arena",
-    "source_url": "https://www.sparkarena.co.nz/all-events/boyz-ii-men-tickets-ae3769",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
-    "dedupe_key": "boyz ii men|spark-arena|2026-12-01T06:00:00.000Z"
-  },
-  {
-    "id": "d2651317f7074742",
-    "title": "Courtney Marie Andrews + Hina",
-    "category": "concert",
-    "venue_id": "double-whammy",
-    "start_at": "2026-12-01T06:30:00.000Z",
-    "est_end_at": "2026-12-01T09:30:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "Moshtix",
-    "source_url": "https://www.moshtix.co.nz/v2/event/courtney-marie-andrews-hina/201118",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
-    "dedupe_key": "courtney marie andrews hina|double-whammy|2026-12-01T06:30:00.000Z"
-  },
-  {
-    "id": "5eac9870530c12df",
-    "title": "A Christmas Carol by Charles Dickens",
-    "category": "show",
-    "venue_id": "the-civic",
-    "start_at": "2026-12-02T06:00:00.000Z",
-    "est_end_at": "2026-12-02T08:30:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "Ticketmaster",
-    "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
-    "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-02T06:00:00.000Z"
-  },
-  {
-    "id": "11ac24703ad424c6",
-    "title": "Allegra Krieger + Mali Mali",
-    "category": "concert",
-    "venue_id": "whammy-bar",
-    "start_at": "2026-12-02T06:30:00.000Z",
-    "est_end_at": "2026-12-02T09:30:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "Moshtix",
-    "source_url": "https://www.moshtix.co.nz/v2/event/allegra-krieger-mali-mali/201119",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
-    "dedupe_key": "allegra krieger mali mali|whammy-bar|2026-12-02T06:30:00.000Z"
-  },
-  {
     "id": "4b3e3e5d1c08f868",
     "title": "A Christmas Carol by Charles Dickens",
     "category": "show",
@@ -86,7 +11,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-03T06:00:00.000Z"
   },
   {
@@ -101,7 +26,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "the sleeping beauty royal new zealand ballet|kiri-te-kanawa-theatre-aotea-centre|2026-12-03T06:30:00.000Z"
   },
   {
@@ -116,7 +41,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/dictaphone-blues-beth-torrance-the-garden-party/201120",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "dictaphone blues beth torrance the garden party|public-bar|2026-12-03T06:30:00.000Z"
   },
   {
@@ -131,7 +56,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-04T06:00:00.000Z"
   },
   {
@@ -146,7 +71,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "the sleeping beauty royal new zealand ballet|kiri-te-kanawa-theatre-aotea-centre|2026-12-04T06:30:00.000Z"
   },
   {
@@ -161,7 +86,7 @@
     "source_name": "BNZ Breakers",
     "source_url": "https://www.nzbreakers.basketball/schedule",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "bnz breakers vs melbourne united|spark-arena|2026-12-04T06:30:00.000Z"
   },
   {
@@ -176,7 +101,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/die-die-die-office-dog/201122",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "die die die office dog|double-whammy|2026-12-04T07:00:00.000Z"
   },
   {
@@ -191,8 +116,23 @@
     "source_name": "Te Atatu AFC",
     "source_url": "https://www.teatatufootball.org/events/2026-santa-parade",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "te atatu peninsula christmas parade|te-atatu-peninsula|2026-12-04T22:00:00.000Z"
+  },
+  {
+    "id": "05dbb9ff8dcb7ca2",
+    "title": "Christmas at the Races",
+    "category": "racing",
+    "venue_id": "ellerslie-racecourse",
+    "start_at": "2026-12-04T23:30:00.000Z",
+    "est_end_at": "2026-12-05T04:30:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Auckland Thoroughbred Racing",
+    "source_url": "https://www.aucklandracing.co.nz/racedays/christmas-at-the-races/",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-02T14:16:05.693Z",
+    "dedupe_key": "christmas at the races|ellerslie-racecourse|2026-12-04T23:30:00.000Z"
   },
   {
     "id": "62044fdd44789f70",
@@ -206,7 +146,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "the sleeping beauty royal new zealand ballet|kiri-te-kanawa-theatre-aotea-centre|2026-12-05T00:30:00.000Z"
   },
   {
@@ -221,7 +161,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-05T01:00:00.000Z"
   },
   {
@@ -236,7 +176,7 @@
     "source_name": "Browns Bay",
     "source_url": "https://brownsbay.org.nz/event1/safe-drive-vehicle-testing-browns-bay-christmas-parade-2026/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "browns bay christmas parade|browns-bay-town-centre|2026-12-05T04:00:00.000Z"
   },
   {
@@ -251,7 +191,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-05T06:00:00.000Z"
   },
   {
@@ -266,7 +206,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/purple-pilgrims-schofield-strangelove/201123",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "purple pilgrims schofield strangelove|ka-hui-st-david-s|2026-12-05T06:00:00.000Z"
   },
   {
@@ -281,7 +221,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "the sleeping beauty royal new zealand ballet|kiri-te-kanawa-theatre-aotea-centre|2026-12-05T06:30:00.000Z"
   },
   {
@@ -296,7 +236,7 @@
     "source_name": "Auckland Live",
     "source_url": "https://www.aucklandlive.co.nz/show/christmas-celebration",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "christmas celebration auckland symphony orchestra|great-hall-auckland-town-hall|2026-12-05T06:30:00.000Z"
   },
   {
@@ -311,8 +251,38 @@
     "source_name": "Spark Arena",
     "source_url": "https://www.sparkarena.co.nz/all-events/j-cole-tickets-ae58904",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "j cole the fall off tour|spark-arena|2026-12-05T07:00:00.000Z"
+  },
+  {
+    "id": "247afa8691649fe0",
+    "title": "Devonport Santa Parade",
+    "category": "other",
+    "venue_id": "devonport-town-centre",
+    "start_at": "2026-12-05T22:00:00.000Z",
+    "est_end_at": "2026-12-06T00:00:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Devonport Christmas Festival",
+    "source_url": "https://www.devonportchristmasfestival.com/about-santa-parade",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-02T14:16:05.693Z",
+    "dedupe_key": "devonport santa parade|devonport-town-centre|2026-12-05T22:00:00.000Z"
+  },
+  {
+    "id": "6c9318203f6c14a6",
+    "title": "Devonport Christmas Festival – Dance in the Park",
+    "category": "festival",
+    "venue_id": "windsor-reserve",
+    "start_at": "2026-12-05T22:30:00.000Z",
+    "est_end_at": "2026-12-06T02:00:00.000Z",
+    "end_time_source": "reported",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/the-devonport-christmas-festival-dance-in-the-park/",
+    "confidence": 0.95,
+    "updated_at": "2026-12-02T14:16:05.693Z",
+    "dedupe_key": "devonport christmas festival dance in the park|windsor-reserve|2026-12-05T22:30:00.000Z"
   },
   {
     "id": "68e3ec6669cae11e",
@@ -326,7 +296,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-06T00:00:00.000Z"
   },
   {
@@ -341,7 +311,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "the sleeping beauty royal new zealand ballet|kiri-te-kanawa-theatre-aotea-centre|2026-12-06T00:30:00.000Z"
   },
   {
@@ -356,7 +326,7 @@
     "source_name": "Bach Musica NZ",
     "source_url": "https://bachmusica.com/2025/12/09/2026-concert-season/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "bach musica nz from stillness to splendour|great-hall-auckland-town-hall|2026-12-06T04:00:00.000Z"
   },
   {
@@ -371,7 +341,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "a christmas carol by charles dickens|the-civic|2026-12-06T05:00:00.000Z"
   },
   {
@@ -386,7 +356,7 @@
     "source_name": "Spark Arena",
     "source_url": "https://www.sparkarena.co.nz/all-events/j-cole-tickets-ae58904",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "j cole the fall off tour|spark-arena|2026-12-06T07:00:00.000Z"
   },
   {
@@ -401,7 +371,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/morning-melodies-tickets/artist/1057512",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "morning melodies royal nz navy band|bruce-mason-centre|2026-12-06T22:00:00.000Z"
   },
   {
@@ -416,7 +386,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/event/240064CCB1982C83",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "babymonster choom world tour|spark-arena|2026-12-08T06:00:00.000Z"
   },
   {
@@ -431,7 +401,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/the-reytons-australian-new-zealand-tour/194390",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "the reytons australian new zealand tour|the-tuning-fork|2026-12-08T06:00:00.000Z"
   },
   {
@@ -446,7 +416,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/tara-clerkin-trio-greatsouth/201124",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "tara clerkin trio greatsouth|double-whammy|2026-12-08T06:30:00.000Z"
   },
   {
@@ -461,7 +431,52 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/dizzee-rascal-tickets/artist/901377",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-01T07:28:04.665Z",
+    "updated_at": "2026-12-02T14:16:05.693Z",
     "dedupe_key": "dizzee rascal we want bass|shed-10-queens-wharf|2026-12-08T07:15:00.000Z"
+  },
+  {
+    "id": "ac2cc0dd1635a35c",
+    "title": "Show Me The Body",
+    "category": "concert",
+    "venue_id": "the-tuning-fork",
+    "start_at": "2026-12-09T06:30:00.000Z",
+    "est_end_at": "2026-12-09T09:30:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/show-me-the-body/201009",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-02T14:16:05.693Z",
+    "dedupe_key": "show me the body|the-tuning-fork|2026-12-09T06:30:00.000Z"
+  },
+  {
+    "id": "9c5b39a0bc42e358",
+    "title": "Under the Arcade: Flowerstream and Hannah Morrell",
+    "category": "concert",
+    "venue_id": "whammy-bar",
+    "start_at": "2026-12-09T06:30:00.000Z",
+    "est_end_at": "2026-12-09T09:30:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Undertheradar",
+    "source_url": "https://www.undertheradar.co.nz/gig/105959/Under-The-Arcade-Presents---Flowerstream-And-Hannah-Morrell.utr",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-02T14:16:05.693Z",
+    "dedupe_key": "under the arcade flowerstream and hannah morrell|whammy-bar|2026-12-09T06:30:00.000Z"
+  },
+  {
+    "id": "d438ab97841e440f",
+    "title": "Muckaround Comedy ft Rhys Mathewson",
+    "category": "show",
+    "venue_id": "big-fan",
+    "start_at": "2026-12-09T07:00:00.000Z",
+    "est_end_at": "2026-12-09T09:30:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Undertheradar",
+    "source_url": "https://www.undertheradar.co.nz/gig/105922/Muckaround-Comedy-Ft-Rhys-Mathewson.utr",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-02T14:16:05.693Z",
+    "dedupe_key": "muckaround comedy ft rhys mathewson|big-fan|2026-12-09T07:00:00.000Z"
   }
 ]

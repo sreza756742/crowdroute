@@ -698,5 +698,25 @@
     "area": "central",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "devonport-town-centre",
+    "name": "Devonport town centre",
+    "address": null,
+    "lat": null,
+    "lng": null,
+    "area": "north",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "windsor-reserve",
+    "name": "Windsor Reserve",
+    "address": "2 Victoria Road, Devonport, Auckland",
+    "lat": null,
+    "lng": null,
+    "area": "north",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
   }
 ]
