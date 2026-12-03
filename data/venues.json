@@ -718,5 +718,15 @@
     "area": "north",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "royal-auckland-and-grange-golf-club",
+    "name": "Royal Auckland and Grange Golf Club",
+    "address": "57 Grange Road South, Papatoetoe, Auckland 2025",
+    "lat": null,
+    "lng": null,
+    "area": "south",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
   }
 ]
