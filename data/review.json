@@ -1892,6 +1892,28 @@
     }
   },
   {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "A Christmas Carol by Charles Dickens",
+      "category": "show",
+      "venue_name": "The Civic",
+      "venue_address": "Queen Street, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-04",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Undertheradar",
     "source_url": "https://www.undertheradar.co.nz/gig/105165/The-AGM.utr",
     "reason": "Start date outside the eight-day window",
@@ -2002,6 +2024,72 @@
     }
   },
   {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "The Sleeping Beauty – Royal New Zealand Ballet",
+      "category": "show",
+      "venue_name": "Kiri Te Kanawa Theatre, Aotea Centre",
+      "venue_address": "50 Mayoral Drive, Auckland CBD, Auckland 1010",
+      "area": "Auckland Central",
+      "start_date": "2026-12-04",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "BNZ Breakers",
+    "source_url": "https://www.nzbreakers.basketball/schedule",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "BNZ Breakers vs Melbourne United",
+      "category": "sport",
+      "venue_name": "Spark Arena",
+      "venue_address": "42 Mahuhu Crescent, Parnell, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-04",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "BNZ Breakers",
+      "source_url": "https://www.nzbreakers.basketball/schedule",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Doors 18:30. Spark Arena lists approximate tip-off at 19:36."
+    }
+  },
+  {
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/die-die-die-office-dog/201122",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Die! Die! Die! + Office Dog",
+      "category": "concert",
+      "venue_name": "Double Whammy",
+      "venue_address": "183 Karangahape Road, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-04",
+      "start_time": "20:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://www.moshtix.co.nz/v2/event/die-die-die-office-dog/201122",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/dictaphone-blues-beth-torrance-the-garden-party/201120",
     "reason": "Start date outside the eight-day window",
@@ -2062,6 +2150,28 @@
       "end_time": "21:00",
       "source_name": "Karangahape Road Business Association",
       "source_url": "https://www.karangahaperoad.com/events",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/twilight-market-2026/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Twilight in the Village",
+      "category": "festival",
+      "venue_name": "Lopdell Precinct",
+      "venue_address": "418 Titirangi Road, Titirangi",
+      "area": "West Auckland",
+      "start_date": "2026-12-04",
+      "start_time": "17:00",
+      "end_date": "2026-12-04",
+      "end_time": "21:00",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/twilight-market-2026/",
       "crowd_band": "",
       "status": "publish",
       "notes": ""

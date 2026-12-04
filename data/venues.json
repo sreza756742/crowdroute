@@ -728,5 +728,25 @@
     "area": "south",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "lopdell-precinct",
+    "name": "Lopdell Precinct",
+    "address": "418 Titirangi Road, Titirangi",
+    "lat": null,
+    "lng": null,
+    "area": "west",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "karanga-plaza",
+    "name": "Karanga Plaza",
+    "address": null,
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
   }
 ]
