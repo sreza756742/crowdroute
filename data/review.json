@@ -1914,6 +1914,50 @@
     }
   },
   {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "A Christmas Carol by Charles Dickens",
+      "category": "show",
+      "venue_name": "The Civic",
+      "venue_address": "Queen Street, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-05",
+      "start_time": "14:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "A Christmas Carol by Charles Dickens",
+      "category": "show",
+      "venue_name": "The Civic",
+      "venue_address": "Queen Street, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-05",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-boletos-auckland/venue/295206",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Undertheradar",
     "source_url": "https://www.undertheradar.co.nz/gig/105165/The-AGM.utr",
     "reason": "Start date outside the eight-day window",
@@ -2046,6 +2090,94 @@
     }
   },
   {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "The Sleeping Beauty – Royal New Zealand Ballet",
+      "category": "show",
+      "venue_name": "Kiri Te Kanawa Theatre, Aotea Centre",
+      "venue_address": "50 Mayoral Drive, Auckland CBD, Auckland 1010",
+      "area": "Auckland Central",
+      "start_date": "2026-12-05",
+      "start_time": "13:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "The Sleeping Beauty – Royal New Zealand Ballet",
+      "category": "show",
+      "venue_name": "Kiri Te Kanawa Theatre, Aotea Centre",
+      "venue_address": "50 Mayoral Drive, Auckland CBD, Auckland 1010",
+      "area": "Auckland Central",
+      "start_date": "2026-12-05",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877?venueId=295207",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Auckland Live",
+    "source_url": "https://www.aucklandlive.co.nz/show/christmas-celebration",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Christmas Celebration – Auckland Symphony Orchestra",
+      "category": "concert",
+      "venue_name": "Great Hall, Auckland Town Hall",
+      "venue_address": "301–317 Queen Street, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-05",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Auckland Live",
+      "source_url": "https://www.aucklandlive.co.nz/show/christmas-celebration",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Spark Arena",
+    "source_url": "https://www.sparkarena.co.nz/all-events/j-cole-tickets-ae58904",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "J. Cole – The Fall-Off Tour",
+      "category": "concert",
+      "venue_name": "Spark Arena",
+      "venue_address": "42 Mahuhu Crescent, Parnell, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-05",
+      "start_time": "20:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Spark Arena",
+      "source_url": "https://www.sparkarena.co.nz/all-events/j-cole-tickets-ae58904",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Doors 19:00. Event starts 20:00."
+    }
+  },
+  {
     "source_name": "BNZ Breakers",
     "source_url": "https://www.nzbreakers.basketball/schedule",
     "reason": "Start date outside the eight-day window",
@@ -2112,6 +2244,94 @@
     }
   },
   {
+    "source_name": "Te Atatu AFC",
+    "source_url": "https://www.teatatufootball.org/events/2026-santa-parade",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Te Atatū Peninsula Christmas Parade",
+      "category": "other",
+      "venue_name": "Te Atatū Peninsula",
+      "venue_address": "",
+      "area": "West Auckland",
+      "start_date": "2026-12-05",
+      "start_time": "11:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Te Atatu AFC",
+      "source_url": "https://www.teatatufootball.org/events/2026-santa-parade",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Browns Bay",
+    "source_url": "https://brownsbay.org.nz/event1/safe-drive-vehicle-testing-browns-bay-christmas-parade-2026/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Browns Bay Christmas Parade",
+      "category": "other",
+      "venue_name": "Browns Bay town centre",
+      "venue_address": "",
+      "area": "North Auckland",
+      "start_date": "2026-12-05",
+      "start_time": "17:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Browns Bay",
+      "source_url": "https://brownsbay.org.nz/event1/safe-drive-vehicle-testing-browns-bay-christmas-parade-2026/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/purple-pilgrims-schofield-strangelove/201123",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Purple Pilgrims + Schofield Strangelove",
+      "category": "concert",
+      "venue_name": "Kāhui St David’s",
+      "venue_address": "",
+      "area": "Auckland Central",
+      "start_date": "2026-12-05",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://www.moshtix.co.nz/v2/event/purple-pilgrims-schofield-strangelove/201123",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Auckland Thoroughbred Racing",
+    "source_url": "https://www.aucklandracing.co.nz/racedays/christmas-at-the-races/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Christmas at the Races",
+      "category": "racing",
+      "venue_name": "Ellerslie Racecourse",
+      "venue_address": "",
+      "area": "Auckland Central",
+      "start_date": "2026-12-05",
+      "start_time": "12:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Auckland Thoroughbred Racing",
+      "source_url": "https://www.aucklandracing.co.nz/racedays/christmas-at-the-races/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Gates open at 11:30. First race at 12:30."
+    }
+  },
+  {
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/venues/the-tuning-fork-auckland/7639",
     "reason": "Start date outside the eight-day window",
@@ -2128,6 +2348,28 @@
       "end_time": "",
       "source_name": "Moshtix",
       "source_url": "https://www.moshtix.co.nz/v2/venues/the-tuning-fork-auckland/7639",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/jinglebeatz-ubuntu/202373",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "JingleBeatz! UBUNTU",
+      "category": "concert",
+      "venue_name": "The Tuning Fork",
+      "venue_address": "42 Mahuhu Crescent, Parnell, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-05",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://www.moshtix.co.nz/v2/event/jinglebeatz-ubuntu/202373",
       "crowd_band": "",
       "status": "publish",
       "notes": ""
@@ -2172,6 +2414,28 @@
       "end_time": "21:00",
       "source_name": "OurAuckland",
       "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/twilight-market-2026/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "AucklandNZ",
+    "source_url": "https://www.aucklandnz.com/events/all-events/karanga-plaza-christmas-market",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Karanga Plaza Christmas Market",
+      "category": "festival",
+      "venue_name": "Karanga Plaza",
+      "venue_address": "",
+      "area": "Auckland Central",
+      "start_date": "2026-12-05",
+      "start_time": "10:00",
+      "end_date": "2026-12-05",
+      "end_time": "18:00",
+      "source_name": "AucklandNZ",
+      "source_url": "https://www.aucklandnz.com/events/all-events/karanga-plaza-christmas-market",
       "crowd_band": "",
       "status": "publish",
       "notes": ""
