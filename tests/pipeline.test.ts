@@ -42,4 +42,24 @@ describe('complete pipeline publication', () => {
     await expect(runPipeline([source], new Date('2026-11-03T00:00:00.000Z'), directory)).rejects.toThrow(/zero/);
     expect(await readFile(path.join(directory, 'events.json'), 'utf8')).toBe(original);
   });
+
+  it('publishes healthy sources when another source fails', async () => {
+    const directory = await makeDataDirectory();
+    const healthy: EventSource = { name: 'Fixture API', fetch: async () => [{
+      sourceId: 'fixture-1', title: 'Fixture Concert', category: 'concert', venueName: 'Spark Arena',
+      startAt: '2026-11-04T06:30:00.000Z', sourceName: 'Fixture API', sourceUrl: 'https://example.com/fixture', confidence: .95, raw: {}
+    }] };
+    const broken: EventSource = { name: 'Down API', fetch: async () => { throw new Error('503'); } };
+    const error = console.error; console.error = () => {};
+    try { await runPipeline([healthy, broken], new Date('2026-11-03T00:00:00.000Z'), directory); } finally { console.error = error; }
+    const meta = metaSchema.parse(JSON.parse(await readFile(path.join(directory, 'meta.json'), 'utf8')));
+    expect(meta.source_counts).toEqual({ 'Fixture API': 1 });
+  });
+
+  it('preserves last-good data when every source fails', async () => {
+    const directory = await makeDataDirectory();
+    const broken: EventSource = { name: 'Down API', fetch: async () => { throw new Error('503'); } };
+    const error = console.error; console.error = () => {};
+    try { await expect(runPipeline([broken], new Date('2026-11-03T00:00:00.000Z'), directory)).rejects.toThrow(/Every event source failed/); } finally { console.error = error; }
+  });
 });

@@ -1,5 +1,6 @@
 import { SCORING_CONFIG } from './scoring.config';
 import type { Day, Event } from './schemas';
+import { aucklandDate } from './time';
 
 export function eventScore(event: Event): number {
   return SCORING_CONFIG.crowdWeights[event.crowd_band] * SCORING_CONFIG.categoryWeights[event.category];
@@ -23,6 +24,5 @@ export function scoreDay(date: string, events: Event[]): Day {
   };
 }
 
-export function localDate(iso: string): string {
-  return new Intl.DateTimeFormat('en-CA', { timeZone: 'Pacific/Auckland', year: 'numeric', month: '2-digit', day: '2-digit' }).format(new Date(iso));
-}
+/** @deprecated Use `aucklandDate` from `./time`; kept for existing callers. */
+export const localDate = (iso: string): string => aucklandDate(iso);

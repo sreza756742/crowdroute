@@ -1,4 +1,5 @@
 import type { Area, Category, CrowdBand } from '../../src/lib/schemas.js';
+import { aucklandLocalToUtc } from '../../src/lib/time.js';
 import type { EventSource, RawEvent } from '../types.js';
 
 const categories = new Set<Category>(['concert', 'festival', 'sport', 'racing', 'show', 'other']);
@@ -41,7 +42,7 @@ export function parseGoogleSheetCsv(csv: string): RawEvent[] {
         category,
         venueName: row.venue_name,
         venueAddress: row.venue_address || undefined,
-        venueArea: areaMap[row.area.toLowerCase()],
+        venueArea: areaMap[(row.area ?? '').toLowerCase()],
         startAt,
         endAt,
         sourceName: row.source_name,
@@ -74,15 +75,6 @@ function parseCsv(input: string): string[][] {
 }
 
 function localAucklandTime(date: string, time: string): string | undefined {
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !/^\d{2}:\d{2}$/.test(time)) return undefined;
-  const [year, month, day] = date.split('-').map(Number);
-  const [hour, minute] = time.split(':').map(Number);
-  const localAsUtc = Date.UTC(year, month - 1, day, hour, minute);
-  const parts = new Intl.DateTimeFormat('en-CA', {
-    timeZone: 'Pacific/Auckland', year: 'numeric', month: '2-digit', day: '2-digit',
-    hour: '2-digit', minute: '2-digit', hourCycle: 'h23'
-  }).formatToParts(new Date(localAsUtc));
-  const value = (type: Intl.DateTimeFormatPartTypes) => Number(parts.find((part) => part.type === type)?.value);
-  const represented = Date.UTC(value('year'), value('month') - 1, value('day'), value('hour'), value('minute'));
-  return new Date(localAsUtc - (represented - localAsUtc)).toISOString();
+  if (!/^\d{4}-\d{2}-\d{2}$/.test(date) || !/^\d{1,2}:\d{2}$/.test(time)) return undefined;
+  return aucklandLocalToUtc(`${date}T${time.padStart(5, '0')}`);
 }
