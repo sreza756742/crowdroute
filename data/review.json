@@ -2288,6 +2288,28 @@
     }
   },
   {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/morning-melodies-tickets/artist/1057512",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Morning Melodies: Royal NZ Navy Band",
+      "category": "concert",
+      "venue_name": "Bruce Mason Centre",
+      "venue_address": "1 The Promenade, Takapuna, Auckland",
+      "area": "North Auckland",
+      "start_date": "2026-12-07",
+      "start_time": "11:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/morning-melodies-tickets/artist/1057512",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/die-die-die-office-dog/201122",
     "reason": "Start date outside the eight-day window",
