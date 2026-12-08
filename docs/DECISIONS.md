@@ -11,3 +11,6 @@
 - 2026-11-03 — Run Lighthouse through an isolated CI action instead of a repository dependency; the local Lighthouse CLI introduced high-severity development-only transitives while the application itself remained clean.
 - 2026-11-03 — Deploy inside the refresh workflow as well as CI because GitHub deliberately does not trigger new workflows from commits pushed with the repository `GITHUB_TOKEN`.
 - 2026-11-03 — Make a weekly timestamp commit instead of merely calling `workflow enable`; scheduled runs alone do not create the repository activity needed to avoid inactivity suspension.
+- 2026-12-07 — Use hash routing (`#/event/<id>`, `#/about`) so the phone back gesture works and event links can be shared, without a router dependency or Pages 404 fallbacks.
+- 2026-12-07 — A single failing source no longer aborts the refresh; the run fails only if every source fails, and the existing drop guard still protects against partial outages.
+- 2026-12-07 — "Today"/"Tomorrow" labels are computed from the current Auckland date, not list position, so stale data is never mislabelled.

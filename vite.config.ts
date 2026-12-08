@@ -32,8 +32,8 @@ export default defineConfig({
         name: 'Auckland Driver Events',
         short_name: 'Driver Events',
         description: 'Expected busy times around Auckland events.',
-        theme_color: '#101416',
-        background_color: '#101416',
+        theme_color: '#0b0d10',
+        background_color: '#0b0d10',
         display: 'standalone',
         start_url: './',
         icons: [{ src: 'driver-mark.svg', sizes: 'any', type: 'image/svg+xml', purpose: 'any maskable' }]

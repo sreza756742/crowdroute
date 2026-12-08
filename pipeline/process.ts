@@ -1,6 +1,6 @@
 import { createHash } from 'node:crypto';
 import { estimateEnd, MAX_DURATION_MINUTES } from '../src/lib/durations.js';
-import { localDate } from '../src/lib/scoring.js';
+import { aucklandDate as localDate } from '../src/lib/time.js';
 import type { Event, ReviewItem, Venue } from '../src/lib/schemas.js';
 import { eventSchema } from '../src/lib/schemas.js';
 import type { RawEvent } from './types.js';
@@ -38,6 +38,8 @@ export function processRawEvents(rawEvents: RawEvent[], venues: Venue[], now = n
   const events: Event[] = [];
   const review: ReviewItem[] = [];
   const venueByName = new Map(venues.map((venue) => [normalise(venue.name), venue]));
+  const firstDate = localDate(now.toISOString());
+  const lastDate = localDate(new Date(now.valueOf() + 7 * 24 * 3_600_000).toISOString());
 
   for (const raw of rawEvents) {
     const { title, venueName, startAt: rawStartAt, sourceUrl, category } = raw;
@@ -53,8 +55,6 @@ export function processRawEvents(rawEvents: RawEvent[], venues: Venue[], now = n
       review.push({ source_name: raw.sourceName, source_url: sourceUrl, reason: 'Invalid start time', raw: raw.raw });
       continue;
     }
-    const firstDate = localDate(now.toISOString());
-    const lastDate = localDate(new Date(now.valueOf() + 7 * 24 * 3_600_000).toISOString());
     const eventDate = localDate(startAt);
     if (eventDate < firstDate || eventDate > lastDate) {
       review.push({ source_name: raw.sourceName, source_url: sourceUrl, reason: 'Start date outside the eight-day window', raw: raw.raw });

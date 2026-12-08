@@ -14,7 +14,16 @@ import type { EventSource } from './types.js';
 export async function runPipeline(sources: EventSource[], now = new Date(), outputDir = path.resolve('data')): Promise<void> {
   const currentVenues = venuesFileSchema.parse(JSON.parse(await readFile(path.join(outputDir, 'venues.json'), 'utf8')));
   const end = new Date(now.valueOf() + 8 * 24 * 3_600_000);
-  const settled = await Promise.all(sources.map(async (source) => ({ source, items: await source.fetch(now, end) })));
+  // One failing source should not discard every other source's events. The
+  // run fails only if *all* sources fail; the drop guard below still protects
+  // against a partial outage shrinking the published data too far.
+  const results = await Promise.allSettled(sources.map(async (source) => ({ source, items: await source.fetch(now, end) })));
+  const settled = results.flatMap((result, index) => {
+    if (result.status === 'fulfilled') return [result.value];
+    console.error(`Source "${sources[index].name}" failed:`, result.reason);
+    return [];
+  });
+  if (sources.length > 0 && settled.length === 0) throw new Error('Every event source failed; last good data preserved.');
   const raw = settled.flatMap(({ items }) => items);
   const venues = enrichVenues(raw, currentVenues);
   const { events, review } = processRawEvents(raw, venues, now);
