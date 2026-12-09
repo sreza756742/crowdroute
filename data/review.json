@@ -2530,6 +2530,72 @@
     }
   },
   {
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/show-me-the-body/201009",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Show Me The Body",
+      "category": "concert",
+      "venue_name": "The Tuning Fork",
+      "venue_address": "42 Mahuhu Crescent, Parnell, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-09",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://www.moshtix.co.nz/v2/event/show-me-the-body/201009",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Undertheradar",
+    "source_url": "https://www.undertheradar.co.nz/gig/105959/Under-The-Arcade-Presents---Flowerstream-And-Hannah-Morrell.utr",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Under the Arcade: Flowerstream and Hannah Morrell",
+      "category": "concert",
+      "venue_name": "Whammy Bar",
+      "venue_address": "183 Karangahape Road, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-09",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Undertheradar",
+      "source_url": "https://www.undertheradar.co.nz/gig/105959/Under-The-Arcade-Presents---Flowerstream-And-Hannah-Morrell.utr",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Undertheradar",
+    "source_url": "https://www.undertheradar.co.nz/gig/105922/Muckaround-Comedy-Ft-Rhys-Mathewson.utr",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Muckaround Comedy ft Rhys Mathewson",
+      "category": "show",
+      "venue_name": "Big Fan",
+      "venue_address": "",
+      "area": "Auckland Central",
+      "start_date": "2026-12-09",
+      "start_time": "20:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Undertheradar",
+      "source_url": "https://www.undertheradar.co.nz/gig/105922/Muckaround-Comedy-Ft-Rhys-Mathewson.utr",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Auckland Thoroughbred Racing",
     "source_url": "https://www.aucklandracing.co.nz/racedays/christmas-at-the-races/",
     "reason": "Start date outside the eight-day window",

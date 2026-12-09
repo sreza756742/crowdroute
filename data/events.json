@@ -1,50 +1,5 @@
 [
   {
-    "id": "ac2cc0dd1635a35c",
-    "title": "Show Me The Body",
-    "category": "concert",
-    "venue_id": "the-tuning-fork",
-    "start_at": "2026-12-09T06:30:00.000Z",
-    "est_end_at": "2026-12-09T09:30:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "Moshtix",
-    "source_url": "https://www.moshtix.co.nz/v2/event/show-me-the-body/201009",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
-    "dedupe_key": "show me the body|the-tuning-fork|2026-12-09T06:30:00.000Z"
-  },
-  {
-    "id": "9c5b39a0bc42e358",
-    "title": "Under the Arcade: Flowerstream and Hannah Morrell",
-    "category": "concert",
-    "venue_id": "whammy-bar",
-    "start_at": "2026-12-09T06:30:00.000Z",
-    "est_end_at": "2026-12-09T09:30:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "Undertheradar",
-    "source_url": "https://www.undertheradar.co.nz/gig/105959/Under-The-Arcade-Presents---Flowerstream-And-Hannah-Morrell.utr",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
-    "dedupe_key": "under the arcade flowerstream and hannah morrell|whammy-bar|2026-12-09T06:30:00.000Z"
-  },
-  {
-    "id": "d438ab97841e440f",
-    "title": "Muckaround Comedy ft Rhys Mathewson",
-    "category": "show",
-    "venue_id": "big-fan",
-    "start_at": "2026-12-09T07:00:00.000Z",
-    "est_end_at": "2026-12-09T09:30:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "Undertheradar",
-    "source_url": "https://www.undertheradar.co.nz/gig/105922/Muckaround-Comedy-Ft-Rhys-Mathewson.utr",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
-    "dedupe_key": "muckaround comedy ft rhys mathewson|big-fan|2026-12-09T07:00:00.000Z"
-  },
-  {
     "id": "5bbf29e64191d068",
     "title": "The Civic Tours",
     "category": "other",
@@ -56,7 +11,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-tours-tickets/artist/2757813",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "the civic tours|the-civic|2026-12-09T22:30:00.000Z"
   },
   {
@@ -71,7 +26,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/uncle-acid-and-the-deadbeats-aus-nz-tour/195198",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "uncle acid and the deadbeats aus nz tour|the-tuning-fork|2026-12-10T06:00:00.000Z"
   },
   {
@@ -86,7 +41,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "the sleeping beauty royal new zealand ballet|kiri-te-kanawa-theatre-aotea-centre|2026-12-10T06:30:00.000Z"
   },
   {
@@ -101,7 +56,7 @@
     "source_name": "Auckland Transport",
     "source_url": "https://at.govt.nz/bus-train-ferry/event-transport/chasing-the-fox-2026",
     "confidence": 0.95,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "chasing the fox|royal-auckland-and-grange-golf-club|2026-12-11T00:00:00.000Z"
   },
   {
@@ -116,7 +71,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/daniel-muggleton-white-here-white-now/195650",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "daniel muggleton white here white now|the-tuning-fork|2026-12-11T05:00:00.000Z"
   },
   {
@@ -131,7 +86,7 @@
     "source_name": "Auckland Live",
     "source_url": "https://www.aucklandlive.co.nz/show/scape",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "danza scape|bruce-mason-centre|2026-12-11T05:00:00.000Z"
   },
   {
@@ -146,7 +101,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/dylan-gossett-tickets/artist/3086445",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "dylan gossett the headed out back tour|great-hall-auckland-town-hall|2026-12-11T06:00:00.000Z"
   },
   {
@@ -161,7 +116,7 @@
     "source_name": "Auckland Transport",
     "source_url": "https://at.govt.nz/bus-train-ferry/event-transport/bnz-breakers-vs-sydney-kings-2026",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "bnz breakers vs sydney kings|spark-arena|2026-12-11T06:30:00.000Z"
   },
   {
@@ -176,7 +131,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "the sleeping beauty royal new zealand ballet|kiri-te-kanawa-theatre-aotea-centre|2026-12-11T06:30:00.000Z"
   },
   {
@@ -191,7 +146,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/bootleg-rascal-%E2%80%98asleep-in-the-machine%E2%80%99-10th-anniversary-tour/198142",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "bootleg rascal asleep in the machine 10th anniversary tour|whammy-bar|2026-12-11T07:00:00.000Z"
   },
   {
@@ -206,7 +161,7 @@
     "source_name": "MOTAT",
     "source_url": "https://motat.nz/events/christmas-lights-2026/",
     "confidence": 0.95,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "motat christmas lights 2026|motat-great-north-road|2026-12-11T07:00:00.000Z"
   },
   {
@@ -221,7 +176,7 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/downtown-christmas-market/",
     "confidence": 0.95,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "downtown christmas market|takutai-square|2026-12-11T19:00:00.000Z"
   },
   {
@@ -236,7 +191,7 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/downtown-christmas-market/",
     "confidence": 0.95,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "downtown christmas market|te-komititanga|2026-12-11T21:00:00.000Z"
   },
   {
@@ -251,7 +206,7 @@
     "source_name": "Auckland Live",
     "source_url": "https://www.aucklandlive.co.nz/show/scape",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "danza mini scape|bruce-mason-centre|2026-12-11T23:00:00.000Z"
   },
   {
@@ -266,7 +221,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "the sleeping beauty royal new zealand ballet|kiri-te-kanawa-theatre-aotea-centre|2026-12-12T00:30:00.000Z"
   },
   {
@@ -281,7 +236,7 @@
     "source_name": "Auckland Live",
     "source_url": "https://www.aucklandlive.co.nz/show/the-nightmare-before-christmas",
     "confidence": 0.95,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "the nightmare before christmas festive costume crafting|aotea-square|2026-12-12T02:00:00.000Z"
   },
   {
@@ -296,7 +251,7 @@
     "source_name": "Auckland Transport",
     "source_url": "https://at.govt.nz/bus-train-ferry/event-transport/auckland-fc-vs-sydney-fc-2026",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "auckland fc vs sydney fc|go-media-stadium|2026-12-12T04:00:00.000Z"
   },
   {
@@ -311,7 +266,7 @@
     "source_name": "Auckland Live",
     "source_url": "https://www.aucklandlive.co.nz/show/the-nightmare-before-christmas",
     "confidence": 0.95,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "the nightmare before christmas costume parade and competition|aotea-square|2026-12-12T05:00:00.000Z"
   },
   {
@@ -326,7 +281,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/15th-the-sound-of-music-a-harmony-through-the-years-2026-auckland-12-12-2026/event/24006573A2B23407",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "15th the sound of music a harmony through the years 2026|concert-chamber-auckland-town-hall|2026-12-12T05:00:00.000Z"
   },
   {
@@ -341,7 +296,7 @@
     "source_name": "Auckland Live",
     "source_url": "https://www.aucklandlive.co.nz/show/the-nightmare-before-christmas",
     "confidence": 0.95,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "the nightmare before christmas outdoor screening|aotea-square|2026-12-12T05:30:00.000Z"
   },
   {
@@ -356,7 +311,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "the sleeping beauty royal new zealand ballet|kiri-te-kanawa-theatre-aotea-centre|2026-12-12T06:30:00.000Z"
   },
   {
@@ -371,7 +326,7 @@
     "source_name": "Auckland Transport",
     "source_url": "https://at.govt.nz/bus-train-ferry/event-transport/coca-cola-christmas-in-the-park-2026",
     "confidence": 0.95,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "christmas in the park 2026|auckland-domain|2026-12-12T06:30:00.000Z"
   },
   {
@@ -386,7 +341,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/come-together-tickets/artist/1598757",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "come together big end of year bash 2026|the-civic|2026-12-12T07:00:00.000Z"
   },
   {
@@ -401,7 +356,7 @@
     "source_name": "MOTAT",
     "source_url": "https://motat.nz/events/christmas-lights-2026/",
     "confidence": 0.95,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "motat christmas lights 2026|motat-great-north-road|2026-12-12T07:00:00.000Z"
   },
   {
@@ -416,7 +371,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/sounds-fun-for-kids-christmas-special-with-suzy-cato-charlotte-and-garin/202704",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "sounds fun for kids christmas special with suzy cato charlotte and garin|the-tuning-fork-spark-arena|2026-12-12T20:30:00.000Z"
   },
   {
@@ -431,7 +386,7 @@
     "source_name": "Auckland Choral",
     "source_url": "https://aucklandchoral.com/concerts/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "handel s messiah auckland choral|great-hall-auckland-town-hall|2026-12-13T04:00:00.000Z"
   },
   {
@@ -446,7 +401,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/event/2400646BCA1D3838",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "a perfect circle|spark-arena|2026-12-13T05:45:00.000Z"
   },
   {
@@ -461,7 +416,7 @@
     "source_name": "MOTAT",
     "source_url": "https://motat.nz/events/christmas-lights-2026/",
     "confidence": 0.95,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "motat christmas lights 2026|motat-great-north-road|2026-12-13T07:00:00.000Z"
   },
   {
@@ -476,7 +431,7 @@
     "source_name": "Auckland Choral",
     "source_url": "https://aucklandchoral.com/concerts/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "handel s messiah auckland choral|great-hall-auckland-town-hall|2026-12-14T06:00:00.000Z"
   },
   {
@@ -491,7 +446,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/love-actually-in-concert-tickets/artist/2712661",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "love actually in concert|the-civic|2026-12-14T06:30:00.000Z"
   },
   {
@@ -506,7 +461,7 @@
     "source_name": "MOTAT",
     "source_url": "https://motat.nz/events/christmas-lights-2026/",
     "confidence": 0.95,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "motat christmas lights 2026|motat-great-north-road|2026-12-14T07:00:00.000Z"
   },
   {
@@ -521,7 +476,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/bruce-mason-centre-tickets-takapuna-beach/venue/295153",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "the sweet caroline tour a tribute to neil diamond|bruce-mason-centre|2026-12-15T06:30:00.000Z"
   },
   {
@@ -536,7 +491,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/air-supply-the-50th-anniversary-celebration-auckland-15-12-2026/event/240064BBE2CB349A",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "air supply the 50th anniversary celebration|the-civic|2026-12-15T07:00:00.000Z"
   },
   {
@@ -551,7 +506,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/bruce-mason-centre-tickets-takapuna-beach/venue/295153",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "an evening with guenther steiner|bruce-mason-centre|2026-12-16T06:30:00.000Z"
   },
   {
@@ -566,7 +521,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/vertigo-on-k-road/202943",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-09T02:14:22.876Z",
+    "updated_at": "2026-12-09T15:46:43.324Z",
     "dedupe_key": "vertigo on k road|whammy-bar|2026-12-16T06:30:00.000Z"
   }
 ]
