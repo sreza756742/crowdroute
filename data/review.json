@@ -2354,6 +2354,94 @@
     }
   },
   {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/event/240064CCB1982C83",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "BABYMONSTER – CHOOM World Tour",
+      "category": "concert",
+      "venue_name": "Spark Arena",
+      "venue_address": "42 Mahuhu Crescent, Parnell, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-08",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/event/240064CCB1982C83",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/the-reytons-australian-new-zealand-tour/194390",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "The Reytons – Australian & New Zealand Tour",
+      "category": "concert",
+      "venue_name": "The Tuning Fork",
+      "venue_address": "42 Mahuhu Crescent, Parnell, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-08",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://www.moshtix.co.nz/v2/event/the-reytons-australian-new-zealand-tour/194390",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/tara-clerkin-trio-greatsouth/201124",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Tara Clerkin Trio + Greatsouth",
+      "category": "concert",
+      "venue_name": "Double Whammy",
+      "venue_address": "183 Karangahape Road, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-08",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://www.moshtix.co.nz/v2/event/tara-clerkin-trio-greatsouth/201124",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Individual ticket page lists Whammy Bar; festival programme lists Double Whammy. Confirm room. Promoter confirms Double Whammy: https://www.banishedmusic.com/tours/tara-clerkin-trio-greatsouth"
+    }
+  },
+  {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/dizzee-rascal-tickets/artist/901377",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Dizzee Rascal – We Want Bass",
+      "category": "concert",
+      "venue_name": "Shed 10, Queens Wharf",
+      "venue_address": "89 Quay Street, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-08",
+      "start_time": "20:15",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/dizzee-rascal-tickets/artist/901377",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/dictaphone-blues-beth-torrance-the-garden-party/201120",
     "reason": "Start date outside the eight-day window",
