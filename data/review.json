@@ -2706,6 +2706,72 @@
     }
   },
   {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/the-civic-tours-tickets/artist/2757813",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "The Civic Tours",
+      "category": "other",
+      "venue_name": "The Civic",
+      "venue_address": "269–287 Queen Street, corner Wellesley Street, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-10",
+      "start_time": "11:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/the-civic-tours-tickets/artist/2757813",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/uncle-acid-and-the-deadbeats-aus-nz-tour/195198",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Uncle Acid and The Deadbeats AUS / NZ Tour",
+      "category": "concert",
+      "venue_name": "The Tuning Fork",
+      "venue_address": "42 Mahuhu Crescent, Parnell, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-10",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://www.moshtix.co.nz/v2/event/uncle-acid-and-the-deadbeats-aus-nz-tour/195198",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "The Sleeping Beauty – Royal New Zealand Ballet",
+      "category": "show",
+      "venue_name": "Kiri Te Kanawa Theatre, Aotea Centre",
+      "venue_address": "50 Mayoral Drive, Auckland CBD, Auckland 1010",
+      "area": "Auckland Central",
+      "start_date": "2026-12-10",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/royal-new-zealand-ballet-tickets/artist/1495877",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Karangahape Road Business Association",
     "source_url": "https://www.karangahaperoad.com/events",
     "reason": "Start date outside the eight-day window",
