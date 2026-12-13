@@ -1,22 +1,12 @@
 [
   {
-    "date": "2026-12-12",
-    "rating": "very_busy",
-    "score": 44.06,
-    "top_event_ids": [
-      "bbc2362601855121",
-      "dbfc1c63f0ced056",
-      "06ecc29c0b47847e"
-    ]
-  },
-  {
     "date": "2026-12-13",
-    "rating": "quiet",
-    "score": 6.98,
+    "rating": "busy",
+    "score": 15,
     "top_event_ids": [
       "8b895298bd3621ab",
-      "b57d013797333678",
-      "84ae3770e8bd0ef9"
+      "ce8b5179596806f7",
+      "be8e37feaf676b4a"
     ]
   },
   {
@@ -50,19 +40,39 @@
   {
     "date": "2026-12-17",
     "rating": "quiet",
-    "score": 0,
-    "top_event_ids": []
+    "score": 2.03,
+    "top_event_ids": [
+      "320f6178ccca6cf1",
+      "35949e77ec29fd02"
+    ]
   },
   {
     "date": "2026-12-18",
     "rating": "quiet",
-    "score": 0,
-    "top_event_ids": []
+    "score": 4.95,
+    "top_event_ids": [
+      "bec7d47dfd4089ab",
+      "52402eb1daabcc33"
+    ]
   },
   {
     "date": "2026-12-19",
-    "rating": "quiet",
-    "score": 0,
-    "top_event_ids": []
+    "rating": "busy",
+    "score": 13.58,
+    "top_event_ids": [
+      "3cde705acba0b1ab",
+      "9d77296d4cccdfa3",
+      "8847944fae27fd6a"
+    ]
+  },
+  {
+    "date": "2026-12-20",
+    "rating": "busy",
+    "score": 8.96,
+    "top_event_ids": [
+      "a2411d938caa050e",
+      "2c1d8671b50671e1",
+      "bfcc8b968389987e"
+    ]
   }
 ]
