@@ -798,5 +798,35 @@
     "area": "central",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "waita-kere-central-library",
+    "name": "Waitākere Central Library",
+    "address": "3 Ratanui Street, Henderson",
+    "lat": null,
+    "lng": null,
+    "area": "west",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "te-atatu-peninsula-community-hub",
+    "name": "Te Atatū Peninsula Community Hub",
+    "address": "595 Te Atatū Road, Te Atatū Peninsula",
+    "lat": null,
+    "lng": null,
+    "area": "west",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "ra-nui-library",
+    "name": "Rānui Library",
+    "address": "431 Swanson Road, Rānui",
+    "lat": null,
+    "lng": null,
+    "area": "west",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
   }
 ]
