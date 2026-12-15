@@ -828,5 +828,55 @@
     "area": "west",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "pakuranga-community-library",
+    "name": "Pakuranga Community Library",
+    "address": "7 Aylesbury Street, Pakuranga",
+    "lat": null,
+    "lng": null,
+    "area": "east",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "ellen-melville-centre",
+    "name": "Ellen Melville Centre",
+    "address": "2 Freyberg Place",
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "point-chevalier-library",
+    "name": "Point Chevalier Library",
+    "address": "1225 Great North Road",
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "st-heliers-library",
+    "name": "St Heliers Library",
+    "address": "32 Saint Heliers Bay Road",
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "resource-recovery-devonport",
+    "name": "Resource Recovery Devonport",
+    "address": "27 Lake Road, Devonport",
+    "lat": null,
+    "lng": null,
+    "area": "north",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
   }
 ]
