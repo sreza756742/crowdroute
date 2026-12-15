@@ -3256,6 +3256,28 @@
     }
   },
   {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/air-supply-the-50th-anniversary-celebration-auckland-15-12-2026/event/240064BBE2CB349A",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Air Supply – The 50th Anniversary Celebration",
+      "category": "concert",
+      "venue_name": "The Civic",
+      "venue_address": "Queen Street, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-15",
+      "start_time": "20:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/air-supply-the-50th-anniversary-celebration-auckland-15-12-2026/event/240064BBE2CB349A",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Auckland Live",
     "source_url": "https://www.aucklandlive.co.nz/show/the-nightmare-before-christmas",
     "reason": "Start date outside the eight-day window",
@@ -3338,6 +3360,28 @@
       "end_time": "",
       "source_name": "Ticketmaster",
       "source_url": "https://www.ticketmaster.co.nz/15th-the-sound-of-music-a-harmony-through-the-years-2026-auckland-12-12-2026/event/24006573A2B23407",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/bruce-mason-centre-tickets-takapuna-beach/venue/295153",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "The Sweet Caroline Tour: A Tribute to Neil Diamond",
+      "category": "concert",
+      "venue_name": "Bruce Mason Centre",
+      "venue_address": "1 The Promenade, Takapuna",
+      "area": "North Auckland",
+      "start_date": "2026-12-15",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/bruce-mason-centre-tickets-takapuna-beach/venue/295153",
       "crowd_band": "",
       "status": "publish",
       "notes": ""
@@ -3558,6 +3602,50 @@
       "end_time": "",
       "source_name": "Moshtix",
       "source_url": "https://www.moshtix.co.nz/v2/event/lila-school-of-bands-term-4-showcase/199270",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/lila-school-of-bands-term-4-showcase/199271",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Lila School of Bands Term 4 Showcase",
+      "category": "concert",
+      "venue_name": "The Tuning Fork",
+      "venue_address": "42–80 Mahuhu Crescent, Parnell",
+      "area": "Auckland Central",
+      "start_date": "2026-12-15",
+      "start_time": "16:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://www.moshtix.co.nz/v2/event/lila-school-of-bands-term-4-showcase/199271",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/11/collage-your-christmas-cards/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Collage your Christmas cards",
+      "category": "other",
+      "venue_name": "Ellen Melville Centre",
+      "venue_address": "2 Freyberg Place",
+      "area": "Auckland Central",
+      "start_date": "2026-12-15",
+      "start_time": "12:00",
+      "end_date": "2026-12-15",
+      "end_time": "15:30",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/11/collage-your-christmas-cards/",
       "crowd_band": "",
       "status": "publish",
       "notes": ""

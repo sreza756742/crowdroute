@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-12-15",
-    "rating": "quiet",
-    "score": 6.64,
-    "top_event_ids": [
-      "281ddf13062a2518",
-      "92b026d724e2f625",
-      "dd0de96d74a2d668"
-    ]
-  },
-  {
     "date": "2026-12-16",
     "rating": "quiet",
     "score": 5.36,
@@ -77,5 +67,11 @@
       "e04825b4151c63a1",
       "34627b73e11536df"
     ]
+  },
+  {
+    "date": "2026-12-23",
+    "rating": "quiet",
+    "score": 0,
+    "top_event_ids": []
   }
 ]
