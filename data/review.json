@@ -3388,6 +3388,50 @@
     }
   },
   {
+    "source_name": "Ticketmaster",
+    "source_url": "https://www.ticketmaster.co.nz/bruce-mason-centre-tickets-takapuna-beach/venue/295153",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "An Evening with Guenther Steiner",
+      "category": "show",
+      "venue_name": "Bruce Mason Centre",
+      "venue_address": "1 The Promenade, Takapuna",
+      "area": "North Auckland",
+      "start_date": "2026-12-16",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Ticketmaster",
+      "source_url": "https://www.ticketmaster.co.nz/bruce-mason-centre-tickets-takapuna-beach/venue/295153",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/vertigo-on-k-road/202943",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Vertigo on K-Road",
+      "category": "concert",
+      "venue_name": "Whammy Bar",
+      "venue_address": "183 Karangahape Road, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-16",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://www.moshtix.co.nz/v2/event/vertigo-on-k-road/202943",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/downtown-christmas-market/",
     "reason": "Start date outside the eight-day window",
@@ -3646,6 +3690,28 @@
       "end_time": "15:30",
       "source_name": "OurAuckland",
       "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/11/collage-your-christmas-cards/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/collage-your-christmas-cards/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Collage your Christmas cards",
+      "category": "other",
+      "venue_name": "Te Atatū Peninsula Community Hub",
+      "venue_address": "595 Te Atatū Road",
+      "area": "West Auckland",
+      "start_date": "2026-12-16",
+      "start_time": "14:00",
+      "end_date": "2026-12-16",
+      "end_time": "17:30",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/collage-your-christmas-cards/",
       "crowd_band": "",
       "status": "publish",
       "notes": ""

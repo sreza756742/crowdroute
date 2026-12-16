@@ -898,5 +898,25 @@
     "area": "central",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "st-mary-s-in-holy-trinity",
+    "name": "St Mary’s-in-Holy Trinity",
+    "address": "446 Parnell Road, Parnell, Auckland",
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "holy-trinity-cathedral",
+    "name": "Holy Trinity Cathedral",
+    "address": "446 Parnell Road, Parnell, Auckland",
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
   }
 ]
