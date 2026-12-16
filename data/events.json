@@ -11,7 +11,7 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/collage-your-christmas-cards/",
     "confidence": 0.95,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "collage your christmas cards|te-atatu-peninsula-community-hub|2026-12-16T01:00:00.000Z"
   },
   {
@@ -26,7 +26,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/bruce-mason-centre-tickets-takapuna-beach/venue/295153",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "an evening with guenther steiner|bruce-mason-centre|2026-12-16T06:30:00.000Z"
   },
   {
@@ -41,7 +41,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/vertigo-on-k-road/202943",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "vertigo on k road|whammy-bar|2026-12-16T06:30:00.000Z"
   },
   {
@@ -56,8 +56,23 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/11/collage-your-christmas-cards/",
     "confidence": 0.95,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "collage your christmas cards|waita-kere-central-library|2026-12-16T21:00:00.000Z"
+  },
+  {
+    "id": "51ac2b806de2b2f0",
+    "title": "12 Days of Christmas – Christmas Movie Magic",
+    "category": "other",
+    "venue_id": "highland-park-library",
+    "start_at": "2026-12-17T02:30:00.000Z",
+    "est_end_at": "2026-12-17T04:00:00.000Z",
+    "end_time_source": "reported",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
+    "confidence": 0.95,
+    "updated_at": "2026-12-16T07:50:16.875Z",
+    "dedupe_key": "12 days of christmas christmas movie magic|highland-park-library|2026-12-17T02:30:00.000Z"
   },
   {
     "id": "320f6178ccca6cf1",
@@ -71,7 +86,7 @@
     "source_name": "Eden Park",
     "source_url": "https://edenpark.co.nz/events/guns-n-roses-thursday-17-december-2026/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "guns n roses world tour 2026|eden-park|2026-12-17T04:45:00.000Z"
   },
   {
@@ -86,7 +101,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/banks-arcade-nz-christmas-tour/201647",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "banks arcade nz christmas tour|the-tuning-fork|2026-12-17T06:30:00.000Z"
   },
   {
@@ -101,8 +116,23 @@
     "source_name": "Spark Arena",
     "source_url": "https://www.sparkarena.co.nz/all-events/wwe-live-tickets-ae830001",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "wwe live new zealand live tour 2026|spark-arena|2026-12-17T06:30:00.000Z"
+  },
+  {
+    "id": "f2ff59d3a9178e01",
+    "title": "12 Days of Christmas – North Pole Card Studio",
+    "category": "other",
+    "venue_id": "highland-park-library",
+    "start_at": "2026-12-18T02:30:00.000Z",
+    "est_end_at": "2026-12-18T03:30:00.000Z",
+    "end_time_source": "reported",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
+    "confidence": 0.95,
+    "updated_at": "2026-12-16T07:50:16.875Z",
+    "dedupe_key": "12 days of christmas north pole card studio|highland-park-library|2026-12-18T02:30:00.000Z"
   },
   {
     "id": "21e1526cb77bee69",
@@ -116,7 +146,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/head-lock-grave-presents-rewake-in-the-mold-of-travail-north-island-tour-auc/200464",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "head lock grave rewake in the mold of travail|the-tuning-fork|2026-12-18T06:00:00.000Z"
   },
   {
@@ -131,7 +161,7 @@
     "source_name": "Auckland Philharmonia",
     "source_url": "https://aucklandphil.nz/experience-akl-phil/whats-on/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "auckland philharmonia christmas cheer|great-hall-auckland-town-hall|2026-12-18T06:30:00.000Z"
   },
   {
@@ -146,7 +176,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/crying-ivy-december-18th/202475",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "crying ivy|big-fan|2026-12-18T06:30:00.000Z"
   },
   {
@@ -161,7 +191,7 @@
     "source_name": "MOTAT",
     "source_url": "https://motat.nz/events/christmas-lights-2026/",
     "confidence": 0.95,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "motat christmas lights 2026|motat-great-north-road|2026-12-18T07:00:00.000Z"
   },
   {
@@ -176,7 +206,7 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/11/collage-your-christmas-cards/",
     "confidence": 0.95,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "collage your christmas cards|point-chevalier-library|2026-12-18T21:00:00.000Z"
   },
   {
@@ -191,7 +221,7 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/zero-waste-christmas-creations/",
     "confidence": 0.95,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "zero waste christmas creations|resource-recovery-devonport|2026-12-18T21:00:00.000Z"
   },
   {
@@ -206,8 +236,23 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/christmas-storytime-and-craft/",
     "confidence": 0.95,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "christmas storytime and craft|ra-nui-library|2026-12-18T21:30:00.000Z"
+  },
+  {
+    "id": "63a4843ba7ce919b",
+    "title": "12 Days of Christmas – Busy Elves Badge Factory",
+    "category": "other",
+    "venue_id": "highland-park-library",
+    "start_at": "2026-12-18T21:30:00.000Z",
+    "est_end_at": "2026-12-18T22:30:00.000Z",
+    "end_time_source": "reported",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
+    "confidence": 0.95,
+    "updated_at": "2026-12-16T07:50:16.875Z",
+    "dedupe_key": "12 days of christmas busy elves badge factory|highland-park-library|2026-12-18T21:30:00.000Z"
   },
   {
     "id": "36acabd963b1be09",
@@ -221,8 +266,23 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/christmas-storytime-and-crafts/",
     "confidence": 0.95,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "christmas storytime and crafts|waita-kere-central-library|2026-12-19T00:00:00.000Z"
+  },
+  {
+    "id": "e55e786cfbb62c9e",
+    "title": "Battle Chorus Xmas",
+    "category": "concert",
+    "venue_id": "aotea-square",
+    "start_at": "2026-12-19T00:00:00.000Z",
+    "est_end_at": "2026-12-19T03:00:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "AucklandNZ",
+    "source_url": "https://www.aucklandnz.com/events/all-events/christmas-in-aotea-square-2026-battle-chorus",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-16T07:50:16.875Z",
+    "dedupe_key": "battle chorus xmas|aotea-square|2026-12-19T00:00:00.000Z"
   },
   {
     "id": "3cde705acba0b1ab",
@@ -236,7 +296,7 @@
     "source_name": "Auckland Philharmonia",
     "source_url": "https://aucklandphil.nz/experience-akl-phil/whats-on/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "auckland philharmonia christmas cheer|great-hall-auckland-town-hall|2026-12-19T02:00:00.000Z"
   },
   {
@@ -251,8 +311,23 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-billets-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "the holiday in concert|the-civic|2026-12-19T02:00:00.000Z"
+  },
+  {
+    "id": "2c02094c469862e6",
+    "title": "Battle Chorus Xmas",
+    "category": "concert",
+    "venue_id": "aotea-square",
+    "start_at": "2026-12-19T04:00:00.000Z",
+    "est_end_at": "2026-12-19T07:00:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "AucklandNZ",
+    "source_url": "https://www.aucklandnz.com/events/all-events/christmas-in-aotea-square-2026-battle-chorus",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-16T07:50:16.875Z",
+    "dedupe_key": "battle chorus xmas|aotea-square|2026-12-19T04:00:00.000Z"
   },
   {
     "id": "8847944fae27fd6a",
@@ -266,7 +341,7 @@
     "source_name": "Ticketmaster",
     "source_url": "https://www.ticketmaster.co.nz/the-civic-auckland-billets-auckland/venue/295206",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "the holiday in concert|the-civic|2026-12-19T06:30:00.000Z"
   },
   {
@@ -281,7 +356,7 @@
     "source_name": "MOTAT",
     "source_url": "https://motat.nz/events/christmas-lights-2026/",
     "confidence": 0.95,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "motat christmas lights 2026|motat-great-north-road|2026-12-19T07:00:00.000Z"
   },
   {
@@ -296,8 +371,38 @@
     "source_name": "Moshtix",
     "source_url": "https://moshtix.co.nz/v2/event/heated-holidays-heated-rivalry-appreciation-party-auckland/202062",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "heated holidays heated rivalry appreciation party|the-tuning-fork|2026-12-19T07:00:00.000Z"
+  },
+  {
+    "id": "8639a5604591e010",
+    "title": "Christmas Crafts with Lissy & Rudi",
+    "category": "other",
+    "venue_id": "aotea-square",
+    "start_at": "2026-12-19T22:00:00.000Z",
+    "est_end_at": "2026-12-20T00:00:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "AucklandNZ",
+    "source_url": "https://www.aucklandnz.com/events/all-events/christmas-crafts-lissy-and-rudi",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-16T07:50:16.875Z",
+    "dedupe_key": "christmas crafts with lissy rudi|aotea-square|2026-12-19T22:00:00.000Z"
+  },
+  {
+    "id": "ee5d18b8e90e2ddb",
+    "title": "12 Days of Christmas – Mini Christmas Beanie Creations",
+    "category": "other",
+    "venue_id": "highland-park-library",
+    "start_at": "2026-12-20T01:30:00.000Z",
+    "est_end_at": "2026-12-20T02:30:00.000Z",
+    "end_time_source": "reported",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
+    "confidence": 0.95,
+    "updated_at": "2026-12-16T07:50:16.875Z",
+    "dedupe_key": "12 days of christmas mini christmas beanie creations|highland-park-library|2026-12-20T01:30:00.000Z"
   },
   {
     "id": "a2411d938caa050e",
@@ -311,7 +416,7 @@
     "source_name": "Spark Arena",
     "source_url": "https://www.sparkarena.co.nz/all-events/queens-of-the-stone-age-tickets-ae410",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "queens of the stone age|spark-arena|2026-12-20T05:35:00.000Z"
   },
   {
@@ -326,7 +431,7 @@
     "source_name": "Moshtix",
     "source_url": "https://moshtix.co.nz/v2/event/thabani-gapara-presents-my-african-christmas/201722",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "thabani gapara presents my african christmas|the-tuning-fork|2026-12-20T06:00:00.000Z"
   },
   {
@@ -341,7 +446,7 @@
     "source_name": "MOTAT",
     "source_url": "https://www.motat.nz/events/christmas-lights-2026/",
     "confidence": 0.95,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "motat christmas lights 2026|motat-great-north-road|2026-12-20T07:00:00.000Z"
   },
   {
@@ -356,7 +461,7 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/a-christmas-monday-movie/",
     "confidence": 0.95,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "a christmas monday movie home alone|waita-kere-central-library|2026-12-20T21:00:00.000Z"
   },
   {
@@ -371,8 +476,23 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/christmas-lego-building-competition/",
     "confidence": 0.95,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "christmas lego building competition|te-atatu-peninsula-community-hub|2026-12-20T21:00:00.000Z"
+  },
+  {
+    "id": "3eb28725042d57c6",
+    "title": "12 Days of Christmas – Merry Moves – Make a Christmas Board Game",
+    "category": "other",
+    "venue_id": "highland-park-library",
+    "start_at": "2026-12-20T21:30:00.000Z",
+    "est_end_at": "2026-12-20T22:30:00.000Z",
+    "end_time_source": "reported",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
+    "confidence": 0.95,
+    "updated_at": "2026-12-16T07:50:16.875Z",
+    "dedupe_key": "12 days of christmas merry moves make a christmas board game|highland-park-library|2026-12-20T21:30:00.000Z"
   },
   {
     "id": "05ebbad6a602bdac",
@@ -386,7 +506,7 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/11/collage-your-christmas-cards/",
     "confidence": 0.95,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "collage your christmas cards|st-heliers-library|2026-12-20T22:00:00.000Z"
   },
   {
@@ -401,8 +521,23 @@
     "source_name": "MOTAT",
     "source_url": "https://motat.nz/events/christmas-lights-2026/",
     "confidence": 0.95,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "motat christmas lights 2026|motat-great-north-road|2026-12-21T07:00:00.000Z"
+  },
+  {
+    "id": "f8047a31ffbfd0b8",
+    "title": "12 Days of Christmas – Christmas Spice Club",
+    "category": "other",
+    "venue_id": "highland-park-library",
+    "start_at": "2026-12-22T01:00:00.000Z",
+    "est_end_at": "2026-12-22T02:00:00.000Z",
+    "end_time_source": "reported",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
+    "confidence": 0.95,
+    "updated_at": "2026-12-16T07:50:16.875Z",
+    "dedupe_key": "12 days of christmas christmas spice club|highland-park-library|2026-12-22T01:00:00.000Z"
   },
   {
     "id": "34627b73e11536df",
@@ -416,7 +551,7 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/diy-christmas-ornaments/",
     "confidence": 0.95,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "diy christmas ornaments|pakuranga-community-library|2026-12-22T03:00:00.000Z"
   },
   {
@@ -431,7 +566,37 @@
     "source_name": "Spark Arena",
     "source_url": "https://www.sparkarena.co.nz/all-events/bnz-breakers-tickets-ae1464427",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-15T13:07:45.665Z",
+    "updated_at": "2026-12-16T07:50:16.875Z",
     "dedupe_key": "bnz breakers v brisbane bullets|spark-arena|2026-12-22T06:30:00.000Z"
+  },
+  {
+    "id": "63e70689c4d832e0",
+    "title": "Christmas Card Making",
+    "category": "other",
+    "venue_id": "central-city-library",
+    "start_at": "2026-12-23T02:00:00.000Z",
+    "est_end_at": "2026-12-23T04:00:00.000Z",
+    "end_time_source": "reported",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/christmas-card-making-central-city-library/",
+    "confidence": 0.95,
+    "updated_at": "2026-12-16T07:50:16.875Z",
+    "dedupe_key": "christmas card making|central-city-library|2026-12-23T02:00:00.000Z"
+  },
+  {
+    "id": "0c80b0e91a46f492",
+    "title": "12 Days of Christmas – Festive Flip and Fold!",
+    "category": "other",
+    "venue_id": "highland-park-library",
+    "start_at": "2026-12-23T02:30:00.000Z",
+    "est_end_at": "2026-12-23T03:30:00.000Z",
+    "end_time_source": "reported",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
+    "confidence": 0.95,
+    "updated_at": "2026-12-16T07:50:16.875Z",
+    "dedupe_key": "12 days of christmas festive flip and fold|highland-park-library|2026-12-23T02:30:00.000Z"
   }
 ]

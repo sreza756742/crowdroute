@@ -772,7 +772,7 @@
   {
     "id": "aotea-square",
     "name": "Aotea Square",
-    "address": null,
+    "address": "291–297 Queen Street, Auckland CBD",
     "lat": null,
     "lng": null,
     "area": "central",
@@ -876,6 +876,26 @@
     "lat": null,
     "lng": null,
     "area": "north",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "highland-park-library",
+    "name": "Highland Park Library",
+    "address": "16 Highland Park Drive, Auckland",
+    "lat": null,
+    "lng": null,
+    "area": "east",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "central-city-library",
+    "name": "Central City Library",
+    "address": "44–46 Lorne Street, Auckland City Centre",
+    "lat": null,
+    "lng": null,
+    "area": "central",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
   }
