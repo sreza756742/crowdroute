@@ -3608,6 +3608,50 @@
     }
   },
   {
+    "source_name": "Eden Park",
+    "source_url": "https://edenpark.co.nz/events/guns-n-roses-thursday-17-december-2026/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Guns N’ Roses – World Tour 2026",
+      "category": "concert",
+      "venue_name": "Eden Park",
+      "venue_address": "",
+      "area": "Auckland Central",
+      "start_date": "2026-12-17",
+      "start_time": "17:45",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Eden Park",
+      "source_url": "https://edenpark.co.nz/events/guns-n-roses-thursday-17-december-2026/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/banks-arcade-nz-christmas-tour/201647",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Banks Arcade – NZ Christmas Tour",
+      "category": "concert",
+      "venue_name": "The Tuning Fork",
+      "venue_address": "",
+      "area": "Auckland Central",
+      "start_date": "2026-12-17",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://www.moshtix.co.nz/v2/event/banks-arcade-nz-christmas-tour/201647",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/frolic-meadow/203484",
     "reason": "Unknown venue",
@@ -3674,6 +3718,28 @@
     }
   },
   {
+    "source_name": "Spark Arena",
+    "source_url": "https://www.sparkarena.co.nz/all-events/wwe-live-tickets-ae830001",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "WWE Live – New Zealand Live Tour 2026",
+      "category": "sport",
+      "venue_name": "Spark Arena",
+      "venue_address": "42 Mahuhu Crescent, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-17",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Spark Arena",
+      "source_url": "https://www.sparkarena.co.nz/all-events/wwe-live-tickets-ae830001",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/11/collage-your-christmas-cards/",
     "reason": "Start date outside the eight-day window",
@@ -3712,6 +3778,50 @@
       "end_time": "17:30",
       "source_name": "OurAuckland",
       "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/collage-your-christmas-cards/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/11/collage-your-christmas-cards/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Collage your Christmas cards",
+      "category": "other",
+      "venue_name": "Waitākere Central Library",
+      "venue_address": "3 Ratanui Street, Henderson",
+      "area": "West Auckland",
+      "start_date": "2026-12-17",
+      "start_time": "10:00",
+      "end_date": "2026-12-17",
+      "end_time": "14:00",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/11/collage-your-christmas-cards/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "12 Days of Christmas – Christmas Movie Magic",
+      "category": "other",
+      "venue_name": "Highland Park Library",
+      "venue_address": "16 Highland Park Drive, Auckland",
+      "area": "East Auckland",
+      "start_date": "2026-12-17",
+      "start_time": "15:30",
+      "end_date": "2026-12-17",
+      "end_time": "17:00",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
       "crowd_band": "",
       "status": "publish",
       "notes": ""

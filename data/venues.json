@@ -918,5 +918,35 @@
     "area": "central",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "glenbrook-station",
+    "name": "Glenbrook Station",
+    "address": null,
+    "lat": null,
+    "lng": null,
+    "area": "south",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "st-paul-s-auckland",
+    "name": "St Paul’s Auckland",
+    "address": "28 Symonds Street, Grafton",
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "the-strand-takapuna",
+    "name": "The Strand, Takapuna",
+    "address": "The Strand, Takapuna",
+    "lat": null,
+    "lng": null,
+    "area": "north",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
   }
 ]

@@ -1,18 +1,8 @@
 [
   {
-    "date": "2026-12-17",
-    "rating": "busy",
-    "score": 7.24,
-    "top_event_ids": [
-      "320f6178ccca6cf1",
-      "35949e77ec29fd02",
-      "6890dccc1057ff95"
-    ]
-  },
-  {
     "date": "2026-12-18",
-    "rating": "busy",
-    "score": 13.58,
+    "rating": "very_busy",
+    "score": 17.51,
     "top_event_ids": [
       "21e1526cb77bee69",
       "bec7d47dfd4089ab",
@@ -22,7 +12,7 @@
   {
     "date": "2026-12-19",
     "rating": "very_busy",
-    "score": 41.63,
+    "score": 45.56,
     "top_event_ids": [
       "e55e786cfbb62c9e",
       "3cde705acba0b1ab",
@@ -31,39 +21,40 @@
   },
   {
     "date": "2026-12-20",
-    "rating": "busy",
-    "score": 13.76,
+    "rating": "very_busy",
+    "score": 21.3,
     "top_event_ids": [
       "a2411d938caa050e",
       "2c1d8671b50671e1",
-      "bfcc8b968389987e"
+      "0b11e424cc261a23"
     ]
   },
   {
     "date": "2026-12-21",
     "rating": "busy",
-    "score": 9.49,
+    "score": 13.43,
     "top_event_ids": [
+      "f44798f19b4e582f",
       "d5369a9763b39c31",
-      "51bc7686d8b1df8f",
-      "14481a8ebf52ada0"
+      "51bc7686d8b1df8f"
     ]
   },
   {
     "date": "2026-12-22",
-    "rating": "quiet",
-    "score": 5.21,
+    "rating": "busy",
+    "score": 9.15,
     "top_event_ids": [
       "e04825b4151c63a1",
-      "f8047a31ffbfd0b8",
-      "34627b73e11536df"
+      "ec6896de9c06c871",
+      "f8047a31ffbfd0b8"
     ]
   },
   {
     "date": "2026-12-23",
     "rating": "quiet",
-    "score": 4.2,
+    "score": 5.14,
     "top_event_ids": [
+      "412e94a3348d3623",
       "63e70689c4d832e0",
       "0c80b0e91a46f492"
     ]
@@ -71,11 +62,21 @@
   {
     "date": "2026-12-24",
     "rating": "quiet",
-    "score": 1.8,
+    "score": 5.4,
     "top_event_ids": [
       "13e51227483e4274",
       "dd15c7bf87adc011",
       "f1fbb1ecdb5d3513"
+    ]
+  },
+  {
+    "date": "2026-12-25",
+    "rating": "busy",
+    "score": 7.95,
+    "top_event_ids": [
+      "fc8939d4baa7bec7",
+      "eb06bffaaf0cb0ba",
+      "2a240e4ee301c9f8"
     ]
   }
 ]
