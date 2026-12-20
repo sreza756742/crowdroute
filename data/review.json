@@ -3784,6 +3784,72 @@
     }
   },
   {
+    "source_name": "Spark Arena",
+    "source_url": "https://www.sparkarena.co.nz/all-events/queens-of-the-stone-age-tickets-ae410",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Queens of the Stone Age",
+      "category": "concert",
+      "venue_name": "Spark Arena",
+      "venue_address": "42 Mahuhu Crescent, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-20",
+      "start_time": "18:35",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Spark Arena",
+      "source_url": "https://www.sparkarena.co.nz/all-events/queens-of-the-stone-age-tickets-ae410",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Moshtix",
+    "source_url": "https://moshtix.co.nz/v2/event/thabani-gapara-presents-my-african-christmas/201722",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Thabani Gapara presents My African Christmas",
+      "category": "concert",
+      "venue_name": "The Tuning Fork",
+      "venue_address": "42 Mahuhu Crescent, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-20",
+      "start_time": "19:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://moshtix.co.nz/v2/event/thabani-gapara-presents-my-african-christmas/201722",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "MOTAT",
+    "source_url": "https://www.motat.nz/events/christmas-lights-2026/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "MOTAT Christmas Lights 2026",
+      "category": "festival",
+      "venue_name": "MOTAT Great North Road",
+      "venue_address": "Gate D, Stadium Road, Western Springs",
+      "area": "Auckland Central",
+      "start_date": "2026-12-20",
+      "start_time": "20:00",
+      "end_date": "2026-12-20",
+      "end_time": "23:00",
+      "source_name": "MOTAT",
+      "source_url": "https://www.motat.nz/events/christmas-lights-2026/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/frolic-meadow/203484",
     "reason": "Unknown venue",
@@ -4158,6 +4224,28 @@
     }
   },
   {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "12 Days of Christmas – Mini Christmas Beanie Creations",
+      "category": "other",
+      "venue_name": "Highland Park Library",
+      "venue_address": "16 Highland Park Drive, Auckland",
+      "area": "East Auckland",
+      "start_date": "2026-12-20",
+      "start_time": "14:30",
+      "end_date": "2026-12-20",
+      "end_time": "15:30",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "AucklandNZ",
     "source_url": "https://www.aucklandnz.com/events/all-events/christmas-in-aotea-square-2026-battle-chorus",
     "reason": "Start date outside the eight-day window",
@@ -4196,6 +4284,28 @@
       "end_time": "",
       "source_name": "AucklandNZ",
       "source_url": "https://www.aucklandnz.com/events/all-events/christmas-in-aotea-square-2026-battle-chorus",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "AucklandNZ",
+    "source_url": "https://www.aucklandnz.com/events/all-events/christmas-crafts-lissy-and-rudi",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Christmas Crafts with Lissy & Rudi",
+      "category": "other",
+      "venue_name": "Aotea Square",
+      "venue_address": "291–297 Queen Street, Auckland CBD",
+      "area": "Auckland Central",
+      "start_date": "2026-12-20",
+      "start_time": "11:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "AucklandNZ",
+      "source_url": "https://www.aucklandnz.com/events/all-events/christmas-crafts-lissy-and-rudi",
       "crowd_band": "",
       "status": "publish",
       "notes": ""
@@ -4246,6 +4356,28 @@
     }
   },
   {
+    "source_name": "Holy Trinity Cathedral",
+    "source_url": "https://www.holy-trinity.org.nz/upcoming",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "A Festival of Nine Lessons and Carols",
+      "category": "other",
+      "venue_name": "Holy Trinity Cathedral",
+      "venue_address": "446 Parnell Road, Parnell, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-20",
+      "start_time": "19:30",
+      "end_date": "2026-12-20",
+      "end_time": "21:00",
+      "source_name": "Holy Trinity Cathedral",
+      "source_url": "https://www.holy-trinity.org.nz/upcoming",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Glenbrook Vintage Railway",
     "source_url": "https://www.gvr.org.nz/trips-events/xmas-lights",
     "reason": "Start date outside the eight-day window",
@@ -4287,6 +4419,94 @@
       "crowd_band": "",
       "status": "publish",
       "notes": "Train rides begin at 6:30 pm."
+    }
+  },
+  {
+    "source_name": "Glenbrook Vintage Railway",
+    "source_url": "https://www.gvr.org.nz/trips-events/xmas-lights",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Christmas Lights – Trains at Night",
+      "category": "festival",
+      "venue_name": "Glenbrook Station",
+      "venue_address": "",
+      "area": "South Auckland",
+      "start_date": "2026-12-20",
+      "start_time": "18:00",
+      "end_date": "2026-12-20",
+      "end_time": "23:00",
+      "source_name": "Glenbrook Vintage Railway",
+      "source_url": "https://www.gvr.org.nz/trips-events/xmas-lights",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Train rides begin at 6:30 pm."
+    }
+  },
+  {
+    "source_name": "St Paul’s Auckland",
+    "source_url": "https://stpauls.org.nz/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Combined Sunday Service",
+      "category": "other",
+      "venue_name": "St Paul’s Auckland",
+      "venue_address": "28 Symonds Street, Grafton",
+      "area": "Auckland Central",
+      "start_date": "2026-12-20",
+      "start_time": "10:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "St Paul’s Auckland",
+      "source_url": "https://stpauls.org.nz/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/09/maungawhau-market/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Maungawhau Market",
+      "category": "festival",
+      "venue_name": "Maungawhau Station",
+      "venue_address": "27 Shaddock Street, Eden Terrace",
+      "area": "Auckland Central",
+      "start_date": "2026-12-20",
+      "start_time": "08:30",
+      "end_date": "2026-12-20",
+      "end_time": "13:30",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/09/maungawhau-market/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/03/the-village-market-helensville/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "The Village Market – Helensville",
+      "category": "festival",
+      "venue_name": "Helensville Showgrounds",
+      "venue_address": "63 Railway Street, Helensville",
+      "area": "North Auckland",
+      "start_date": "2026-12-20",
+      "start_time": "08:30",
+      "end_date": "2026-12-20",
+      "end_time": "13:00",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/03/the-village-market-helensville/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
     }
   }
 ]
