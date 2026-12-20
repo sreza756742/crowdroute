@@ -948,5 +948,25 @@
     "area": "north",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "maungawhau-station",
+    "name": "Maungawhau Station",
+    "address": "27 Shaddock Street, Eden Terrace",
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "helensville-showgrounds",
+    "name": "Helensville Showgrounds",
+    "address": "63 Railway Street, Helensville",
+    "lat": null,
+    "lng": null,
+    "area": "north",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
   }
 ]
