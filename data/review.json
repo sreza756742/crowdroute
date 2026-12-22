@@ -4093,6 +4093,50 @@
   },
   {
     "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/diy-christmas-ornaments/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "DIY Christmas Ornaments",
+      "category": "other",
+      "venue_name": "Pakuranga Community Library",
+      "venue_address": "7 Aylesbury Street, Pakuranga",
+      "area": "East Auckland",
+      "start_date": "2026-12-22",
+      "start_time": "16:00",
+      "end_date": "2026-12-22",
+      "end_time": "16:30",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/diy-christmas-ornaments/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Spark Arena",
+    "source_url": "https://www.sparkarena.co.nz/all-events/bnz-breakers-tickets-ae1464427",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "BNZ Breakers v Brisbane Bullets",
+      "category": "sport",
+      "venue_name": "Spark Arena",
+      "venue_address": "42 Mahuhu Crescent, Auckland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-22",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Spark Arena",
+      "source_url": "https://www.sparkarena.co.nz/all-events/bnz-breakers-tickets-ae1464427",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/11/collage-your-christmas-cards/",
     "reason": "Start date outside the eight-day window",
     "raw": {
@@ -4356,6 +4400,28 @@
     }
   },
   {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "12 Days of Christmas – Christmas Spice Club",
+      "category": "other",
+      "venue_name": "Highland Park Library",
+      "venue_address": "16 Highland Park Drive, Auckland",
+      "area": "East Auckland",
+      "start_date": "2026-12-22",
+      "start_time": "14:00",
+      "end_date": "2026-12-22",
+      "end_time": "15:00",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "AucklandNZ",
     "source_url": "https://www.aucklandnz.com/events/all-events/christmas-in-aotea-square-2026-battle-chorus",
     "reason": "Start date outside the eight-day window",
@@ -4567,6 +4633,28 @@
       "start_date": "2026-12-21",
       "start_time": "18:00",
       "end_date": "2026-12-21",
+      "end_time": "23:00",
+      "source_name": "Glenbrook Vintage Railway",
+      "source_url": "https://www.gvr.org.nz/trips-events/xmas-lights",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Train rides begin at 6:30 pm."
+    }
+  },
+  {
+    "source_name": "Glenbrook Vintage Railway",
+    "source_url": "https://www.gvr.org.nz/trips-events/xmas-lights",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Christmas Lights – Trains at Night",
+      "category": "festival",
+      "venue_name": "Glenbrook Station",
+      "venue_address": "",
+      "area": "South Auckland",
+      "start_date": "2026-12-22",
+      "start_time": "18:00",
+      "end_date": "2026-12-22",
       "end_time": "23:00",
       "source_name": "Glenbrook Vintage Railway",
       "source_url": "https://www.gvr.org.nz/trips-events/xmas-lights",

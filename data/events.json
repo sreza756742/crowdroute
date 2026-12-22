@@ -1,65 +1,5 @@
 [
   {
-    "id": "f8047a31ffbfd0b8",
-    "title": "12 Days of Christmas – Christmas Spice Club",
-    "category": "other",
-    "venue_id": "highland-park-library",
-    "start_at": "2026-12-22T01:00:00.000Z",
-    "est_end_at": "2026-12-22T02:00:00.000Z",
-    "end_time_source": "reported",
-    "crowd_band": "unknown",
-    "source_name": "OurAuckland",
-    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
-    "confidence": 0.95,
-    "updated_at": "2026-12-22T09:43:38.520Z",
-    "dedupe_key": "12 days of christmas christmas spice club|highland-park-library|2026-12-22T01:00:00.000Z"
-  },
-  {
-    "id": "34627b73e11536df",
-    "title": "DIY Christmas Ornaments",
-    "category": "other",
-    "venue_id": "pakuranga-community-library",
-    "start_at": "2026-12-22T03:00:00.000Z",
-    "est_end_at": "2026-12-22T03:30:00.000Z",
-    "end_time_source": "reported",
-    "crowd_band": "unknown",
-    "source_name": "OurAuckland",
-    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/diy-christmas-ornaments/",
-    "confidence": 0.95,
-    "updated_at": "2026-12-22T09:43:38.520Z",
-    "dedupe_key": "diy christmas ornaments|pakuranga-community-library|2026-12-22T03:00:00.000Z"
-  },
-  {
-    "id": "ec6896de9c06c871",
-    "title": "Christmas Lights – Trains at Night",
-    "category": "festival",
-    "venue_id": "glenbrook-station",
-    "start_at": "2026-12-22T05:00:00.000Z",
-    "est_end_at": "2026-12-22T10:00:00.000Z",
-    "end_time_source": "reported",
-    "crowd_band": "unknown",
-    "source_name": "Glenbrook Vintage Railway",
-    "source_url": "https://www.gvr.org.nz/trips-events/xmas-lights",
-    "confidence": 0.95,
-    "updated_at": "2026-12-22T09:43:38.520Z",
-    "dedupe_key": "christmas lights trains at night|glenbrook-station|2026-12-22T05:00:00.000Z"
-  },
-  {
-    "id": "e04825b4151c63a1",
-    "title": "BNZ Breakers v Brisbane Bullets",
-    "category": "sport",
-    "venue_id": "spark-arena",
-    "start_at": "2026-12-22T06:30:00.000Z",
-    "est_end_at": "2026-12-22T09:30:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "Spark Arena",
-    "source_url": "https://www.sparkarena.co.nz/all-events/bnz-breakers-tickets-ae1464427",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-22T09:43:38.520Z",
-    "dedupe_key": "bnz breakers v brisbane bullets|spark-arena|2026-12-22T06:30:00.000Z"
-  },
-  {
     "id": "63e70689c4d832e0",
     "title": "Christmas Card Making",
     "category": "other",
@@ -71,7 +11,7 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/christmas-card-making-central-city-library/",
     "confidence": 0.95,
-    "updated_at": "2026-12-22T09:43:38.520Z",
+    "updated_at": "2026-12-22T21:46:00.212Z",
     "dedupe_key": "christmas card making|central-city-library|2026-12-23T02:00:00.000Z"
   },
   {
@@ -86,7 +26,7 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
     "confidence": 0.95,
-    "updated_at": "2026-12-22T09:43:38.520Z",
+    "updated_at": "2026-12-22T21:46:00.212Z",
     "dedupe_key": "12 days of christmas festive flip and fold|highland-park-library|2026-12-23T02:30:00.000Z"
   },
   {
@@ -101,7 +41,7 @@
     "source_name": "Glenbrook Vintage Railway",
     "source_url": "https://www.gvr.org.nz/trips-events/xmas-lights",
     "confidence": 0.95,
-    "updated_at": "2026-12-22T09:43:38.520Z",
+    "updated_at": "2026-12-22T21:46:00.212Z",
     "dedupe_key": "christmas lights trains at night|glenbrook-station|2026-12-23T05:00:00.000Z"
   },
   {
@@ -116,7 +56,7 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
     "confidence": 0.95,
-    "updated_at": "2026-12-22T09:43:38.520Z",
+    "updated_at": "2026-12-22T21:46:00.212Z",
     "dedupe_key": "12 days of christmas a special christmas keepsake|highland-park-library|2026-12-24T01:30:00.000Z"
   },
   {
@@ -131,7 +71,7 @@
     "source_name": "Holy Trinity Cathedral",
     "source_url": "https://www.holy-trinity.org.nz/upcoming",
     "confidence": 0.95,
-    "updated_at": "2026-12-22T09:43:38.520Z",
+    "updated_at": "2026-12-22T21:46:00.212Z",
     "dedupe_key": "christingle service|holy-trinity-cathedral|2026-12-24T05:00:00.000Z"
   },
   {
@@ -146,7 +86,7 @@
     "source_name": "Holy Trinity Cathedral",
     "source_url": "https://www.holy-trinity.org.nz/upcoming",
     "confidence": 0.95,
-    "updated_at": "2026-12-22T09:43:38.520Z",
+    "updated_at": "2026-12-22T21:46:00.212Z",
     "dedupe_key": "midnight mass|holy-trinity-cathedral|2026-12-24T10:00:00.000Z"
   },
   {
@@ -161,7 +101,7 @@
     "source_name": "St Paul’s Auckland",
     "source_url": "https://stpauls.org.nz/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-22T09:43:38.520Z",
+    "updated_at": "2026-12-22T21:46:00.212Z",
     "dedupe_key": "christmas eve service|st-paul-s-auckland|2026-12-24T10:00:00.000Z"
   },
   {
@@ -176,7 +116,7 @@
     "source_name": "Holy Trinity Cathedral",
     "source_url": "https://www.holy-trinity.org.nz/upcoming",
     "confidence": 0.95,
-    "updated_at": "2026-12-22T09:43:38.520Z",
+    "updated_at": "2026-12-22T21:46:00.212Z",
     "dedupe_key": "christmas choral eucharist|holy-trinity-cathedral|2026-12-24T21:00:00.000Z"
   },
   {
@@ -191,7 +131,7 @@
     "source_name": "AucklandNZ",
     "source_url": "https://www.aucklandnz.com/events/all-events/christmas-at-te-parenga",
     "confidence": 0.95,
-    "updated_at": "2026-12-22T09:43:38.520Z",
+    "updated_at": "2026-12-22T21:46:00.212Z",
     "dedupe_key": "christmas at te parenga|the-strand-takapuna|2026-12-24T21:00:00.000Z"
   },
   {
@@ -206,7 +146,7 @@
     "source_name": "St Paul’s Auckland",
     "source_url": "https://stpauls.org.nz/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-22T09:43:38.520Z",
+    "updated_at": "2026-12-22T21:46:00.212Z",
     "dedupe_key": "mandarin christmas day service|st-paul-s-auckland|2026-12-24T22:00:00.000Z"
   },
   {
@@ -221,7 +161,7 @@
     "source_name": "Auckland Thoroughbred Racing",
     "source_url": "https://www.aucklandracing.co.nz/racedays/boxing-day-races/",
     "confidence": 0.95,
-    "updated_at": "2026-12-22T09:43:38.520Z",
+    "updated_at": "2026-12-22T21:46:00.212Z",
     "dedupe_key": "skycity boxing day races|ellerslie-racecourse|2026-12-25T23:30:00.000Z"
   },
   {
@@ -236,7 +176,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/day-we-ran/199455",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-22T09:43:38.520Z",
+    "updated_at": "2026-12-22T21:46:00.212Z",
     "dedupe_key": "day we ran|the-tuning-fork|2026-12-27T06:30:00.000Z"
   }
 ]
