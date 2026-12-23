@@ -4422,6 +4422,50 @@
     }
   },
   {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "12 Days of Christmas – Festive Flip and Fold!",
+      "category": "other",
+      "venue_name": "Highland Park Library",
+      "venue_address": "16 Highland Park Drive, Auckland",
+      "area": "East Auckland",
+      "start_date": "2026-12-23",
+      "start_time": "15:30",
+      "end_date": "2026-12-23",
+      "end_time": "16:30",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/christmas-card-making-central-city-library/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Christmas Card Making",
+      "category": "other",
+      "venue_name": "Central City Library",
+      "venue_address": "44–46 Lorne Street, Auckland City Centre",
+      "area": "Auckland Central",
+      "start_date": "2026-12-23",
+      "start_time": "15:00",
+      "end_date": "2026-12-23",
+      "end_time": "17:00",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/christmas-card-making-central-city-library/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "AucklandNZ",
     "source_url": "https://www.aucklandnz.com/events/all-events/christmas-in-aotea-square-2026-battle-chorus",
     "reason": "Start date outside the eight-day window",
@@ -4655,6 +4699,28 @@
       "start_date": "2026-12-22",
       "start_time": "18:00",
       "end_date": "2026-12-22",
+      "end_time": "23:00",
+      "source_name": "Glenbrook Vintage Railway",
+      "source_url": "https://www.gvr.org.nz/trips-events/xmas-lights",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Train rides begin at 6:30 pm."
+    }
+  },
+  {
+    "source_name": "Glenbrook Vintage Railway",
+    "source_url": "https://www.gvr.org.nz/trips-events/xmas-lights",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Christmas Lights – Trains at Night",
+      "category": "festival",
+      "venue_name": "Glenbrook Station",
+      "venue_address": "",
+      "area": "South Auckland",
+      "start_date": "2026-12-23",
+      "start_time": "18:00",
+      "end_date": "2026-12-23",
       "end_time": "23:00",
       "source_name": "Glenbrook Vintage Railway",
       "source_url": "https://www.gvr.org.nz/trips-events/xmas-lights",
