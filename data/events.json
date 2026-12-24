@@ -11,7 +11,7 @@
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
     "confidence": 0.95,
-    "updated_at": "2026-12-23T21:44:22.360Z",
+    "updated_at": "2026-12-24T09:40:41.247Z",
     "dedupe_key": "12 days of christmas a special christmas keepsake|highland-park-library|2026-12-24T01:30:00.000Z"
   },
   {
@@ -26,7 +26,7 @@
     "source_name": "Holy Trinity Cathedral",
     "source_url": "https://www.holy-trinity.org.nz/upcoming",
     "confidence": 0.95,
-    "updated_at": "2026-12-23T21:44:22.360Z",
+    "updated_at": "2026-12-24T09:40:41.247Z",
     "dedupe_key": "christingle service|holy-trinity-cathedral|2026-12-24T05:00:00.000Z"
   },
   {
@@ -41,7 +41,7 @@
     "source_name": "Holy Trinity Cathedral",
     "source_url": "https://www.holy-trinity.org.nz/upcoming",
     "confidence": 0.95,
-    "updated_at": "2026-12-23T21:44:22.360Z",
+    "updated_at": "2026-12-24T09:40:41.247Z",
     "dedupe_key": "midnight mass|holy-trinity-cathedral|2026-12-24T10:00:00.000Z"
   },
   {
@@ -56,7 +56,7 @@
     "source_name": "St Paul’s Auckland",
     "source_url": "https://stpauls.org.nz/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-23T21:44:22.360Z",
+    "updated_at": "2026-12-24T09:40:41.247Z",
     "dedupe_key": "christmas eve service|st-paul-s-auckland|2026-12-24T10:00:00.000Z"
   },
   {
@@ -71,7 +71,7 @@
     "source_name": "Holy Trinity Cathedral",
     "source_url": "https://www.holy-trinity.org.nz/upcoming",
     "confidence": 0.95,
-    "updated_at": "2026-12-23T21:44:22.360Z",
+    "updated_at": "2026-12-24T09:40:41.247Z",
     "dedupe_key": "christmas choral eucharist|holy-trinity-cathedral|2026-12-24T21:00:00.000Z"
   },
   {
@@ -86,7 +86,7 @@
     "source_name": "AucklandNZ",
     "source_url": "https://www.aucklandnz.com/events/all-events/christmas-at-te-parenga",
     "confidence": 0.95,
-    "updated_at": "2026-12-23T21:44:22.360Z",
+    "updated_at": "2026-12-24T09:40:41.247Z",
     "dedupe_key": "christmas at te parenga|the-strand-takapuna|2026-12-24T21:00:00.000Z"
   },
   {
@@ -101,7 +101,7 @@
     "source_name": "St Paul’s Auckland",
     "source_url": "https://stpauls.org.nz/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-23T21:44:22.360Z",
+    "updated_at": "2026-12-24T09:40:41.247Z",
     "dedupe_key": "mandarin christmas day service|st-paul-s-auckland|2026-12-24T22:00:00.000Z"
   },
   {
@@ -116,7 +116,7 @@
     "source_name": "Auckland Thoroughbred Racing",
     "source_url": "https://www.aucklandracing.co.nz/racedays/boxing-day-races/",
     "confidence": 0.95,
-    "updated_at": "2026-12-23T21:44:22.360Z",
+    "updated_at": "2026-12-24T09:40:41.247Z",
     "dedupe_key": "skycity boxing day races|ellerslie-racecourse|2026-12-25T23:30:00.000Z"
   },
   {
@@ -131,7 +131,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/day-we-ran/199455",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-23T21:44:22.360Z",
+    "updated_at": "2026-12-24T09:40:41.247Z",
     "dedupe_key": "day we ran|the-tuning-fork|2026-12-27T06:30:00.000Z"
   }
 ]
