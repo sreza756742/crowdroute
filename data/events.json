@@ -1,65 +1,5 @@
 [
   {
-    "id": "13e51227483e4274",
-    "title": "12 Days of Christmas – A Special Christmas Keepsake",
-    "category": "other",
-    "venue_id": "highland-park-library",
-    "start_at": "2026-12-24T01:30:00.000Z",
-    "est_end_at": "2026-12-24T02:30:00.000Z",
-    "end_time_source": "reported",
-    "crowd_band": "unknown",
-    "source_name": "OurAuckland",
-    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/12-days-of-christmas/",
-    "confidence": 0.95,
-    "updated_at": "2026-12-24T09:40:41.247Z",
-    "dedupe_key": "12 days of christmas a special christmas keepsake|highland-park-library|2026-12-24T01:30:00.000Z"
-  },
-  {
-    "id": "dd15c7bf87adc011",
-    "title": "Christingle Service",
-    "category": "other",
-    "venue_id": "holy-trinity-cathedral",
-    "start_at": "2026-12-24T05:00:00.000Z",
-    "est_end_at": "2026-12-24T06:30:00.000Z",
-    "end_time_source": "reported",
-    "crowd_band": "unknown",
-    "source_name": "Holy Trinity Cathedral",
-    "source_url": "https://www.holy-trinity.org.nz/upcoming",
-    "confidence": 0.95,
-    "updated_at": "2026-12-24T09:40:41.247Z",
-    "dedupe_key": "christingle service|holy-trinity-cathedral|2026-12-24T05:00:00.000Z"
-  },
-  {
-    "id": "f1fbb1ecdb5d3513",
-    "title": "Midnight Mass",
-    "category": "other",
-    "venue_id": "holy-trinity-cathedral",
-    "start_at": "2026-12-24T10:00:00.000Z",
-    "est_end_at": "2026-12-24T11:30:00.000Z",
-    "end_time_source": "reported",
-    "crowd_band": "unknown",
-    "source_name": "Holy Trinity Cathedral",
-    "source_url": "https://www.holy-trinity.org.nz/upcoming",
-    "confidence": 0.95,
-    "updated_at": "2026-12-24T09:40:41.247Z",
-    "dedupe_key": "midnight mass|holy-trinity-cathedral|2026-12-24T10:00:00.000Z"
-  },
-  {
-    "id": "e430172efee359ee",
-    "title": "Christmas Eve Service",
-    "category": "other",
-    "venue_id": "st-paul-s-auckland",
-    "start_at": "2026-12-24T10:00:00.000Z",
-    "est_end_at": "2026-12-24T12:00:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "St Paul’s Auckland",
-    "source_url": "https://stpauls.org.nz/",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-24T09:40:41.247Z",
-    "dedupe_key": "christmas eve service|st-paul-s-auckland|2026-12-24T10:00:00.000Z"
-  },
-  {
     "id": "eb06bffaaf0cb0ba",
     "title": "Christmas Choral Eucharist",
     "category": "other",
@@ -71,7 +11,7 @@
     "source_name": "Holy Trinity Cathedral",
     "source_url": "https://www.holy-trinity.org.nz/upcoming",
     "confidence": 0.95,
-    "updated_at": "2026-12-24T09:40:41.247Z",
+    "updated_at": "2026-12-24T21:45:47.702Z",
     "dedupe_key": "christmas choral eucharist|holy-trinity-cathedral|2026-12-24T21:00:00.000Z"
   },
   {
@@ -86,7 +26,7 @@
     "source_name": "AucklandNZ",
     "source_url": "https://www.aucklandnz.com/events/all-events/christmas-at-te-parenga",
     "confidence": 0.95,
-    "updated_at": "2026-12-24T09:40:41.247Z",
+    "updated_at": "2026-12-24T21:45:47.702Z",
     "dedupe_key": "christmas at te parenga|the-strand-takapuna|2026-12-24T21:00:00.000Z"
   },
   {
@@ -101,7 +41,7 @@
     "source_name": "St Paul’s Auckland",
     "source_url": "https://stpauls.org.nz/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-24T09:40:41.247Z",
+    "updated_at": "2026-12-24T21:45:47.702Z",
     "dedupe_key": "mandarin christmas day service|st-paul-s-auckland|2026-12-24T22:00:00.000Z"
   },
   {
@@ -116,7 +56,7 @@
     "source_name": "Auckland Thoroughbred Racing",
     "source_url": "https://www.aucklandracing.co.nz/racedays/boxing-day-races/",
     "confidence": 0.95,
-    "updated_at": "2026-12-24T09:40:41.247Z",
+    "updated_at": "2026-12-24T21:45:47.702Z",
     "dedupe_key": "skycity boxing day races|ellerslie-racecourse|2026-12-25T23:30:00.000Z"
   },
   {
@@ -131,7 +71,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/day-we-ran/199455",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-24T09:40:41.247Z",
+    "updated_at": "2026-12-24T21:45:47.702Z",
     "dedupe_key": "day we ran|the-tuning-fork|2026-12-27T06:30:00.000Z"
   }
 ]
