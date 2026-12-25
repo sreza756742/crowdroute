@@ -1,50 +1,5 @@
 [
   {
-    "id": "eb06bffaaf0cb0ba",
-    "title": "Christmas Choral Eucharist",
-    "category": "other",
-    "venue_id": "holy-trinity-cathedral",
-    "start_at": "2026-12-24T21:00:00.000Z",
-    "est_end_at": "2026-12-24T22:30:00.000Z",
-    "end_time_source": "reported",
-    "crowd_band": "unknown",
-    "source_name": "Holy Trinity Cathedral",
-    "source_url": "https://www.holy-trinity.org.nz/upcoming",
-    "confidence": 0.95,
-    "updated_at": "2026-12-25T09:42:34.596Z",
-    "dedupe_key": "christmas choral eucharist|holy-trinity-cathedral|2026-12-24T21:00:00.000Z"
-  },
-  {
-    "id": "fc8939d4baa7bec7",
-    "title": "Christmas at Te Parenga",
-    "category": "show",
-    "venue_id": "the-strand-takapuna",
-    "start_at": "2026-12-24T21:00:00.000Z",
-    "est_end_at": "2026-12-24T21:30:00.000Z",
-    "end_time_source": "reported",
-    "crowd_band": "unknown",
-    "source_name": "AucklandNZ",
-    "source_url": "https://www.aucklandnz.com/events/all-events/christmas-at-te-parenga",
-    "confidence": 0.95,
-    "updated_at": "2026-12-25T09:42:34.596Z",
-    "dedupe_key": "christmas at te parenga|the-strand-takapuna|2026-12-24T21:00:00.000Z"
-  },
-  {
-    "id": "2a240e4ee301c9f8",
-    "title": "Mandarin Christmas Day Service",
-    "category": "other",
-    "venue_id": "st-paul-s-auckland",
-    "start_at": "2026-12-24T22:00:00.000Z",
-    "est_end_at": "2026-12-25T00:00:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "St Paul’s Auckland",
-    "source_url": "https://stpauls.org.nz/",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-25T09:42:34.596Z",
-    "dedupe_key": "mandarin christmas day service|st-paul-s-auckland|2026-12-24T22:00:00.000Z"
-  },
-  {
     "id": "4cee0fe50d119e07",
     "title": "SkyCity Boxing Day Races",
     "category": "racing",
@@ -56,8 +11,38 @@
     "source_name": "Auckland Thoroughbred Racing",
     "source_url": "https://www.aucklandracing.co.nz/racedays/boxing-day-races/",
     "confidence": 0.95,
-    "updated_at": "2026-12-25T09:42:34.596Z",
+    "updated_at": "2026-12-25T21:46:30.721Z",
     "dedupe_key": "skycity boxing day races|ellerslie-racecourse|2026-12-25T23:30:00.000Z"
+  },
+  {
+    "id": "6f79d43f02609f1a",
+    "title": "Auckland Hearts v Northern Brave",
+    "category": "sport",
+    "venue_id": "kennards-hire-community-oval-eden-park",
+    "start_at": "2026-12-26T23:30:00.000Z",
+    "est_end_at": "2026-12-27T02:30:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Eden Park",
+    "source_url": "https://edenpark.co.nz/events/auckland-v-northern-districts-sunday-27-december-2026/",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-25T21:46:30.721Z",
+    "dedupe_key": "auckland hearts v northern brave|kennards-hire-community-oval-eden-park|2026-12-26T23:30:00.000Z"
+  },
+  {
+    "id": "0959be0ca8e644e8",
+    "title": "Auckland Aces v Northern Brave",
+    "category": "sport",
+    "venue_id": "kennards-hire-community-oval-eden-park",
+    "start_at": "2026-12-27T03:15:00.000Z",
+    "est_end_at": "2026-12-27T06:15:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Eden Park",
+    "source_url": "https://edenpark.co.nz/events/auckland-v-northern-districts-sunday-27-december-2026/",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-25T21:46:30.721Z",
+    "dedupe_key": "auckland aces v northern brave|kennards-hire-community-oval-eden-park|2026-12-27T03:15:00.000Z"
   },
   {
     "id": "6ff334e3f7d8b867",
@@ -71,7 +56,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/day-we-ran/199455",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-25T09:42:34.596Z",
+    "updated_at": "2026-12-25T21:46:30.721Z",
     "dedupe_key": "day we ran|the-tuning-fork|2026-12-27T06:30:00.000Z"
   },
   {
@@ -86,8 +71,53 @@
     "source_name": "Auckland Live",
     "source_url": "https://www.aucklandlive.co.nz/faq-manava-midnight",
     "confidence": 0.95,
-    "updated_at": "2026-12-25T09:42:34.596Z",
+    "updated_at": "2026-12-25T21:46:30.721Z",
     "dedupe_key": "ma nava midnight|aotea-square|2026-12-31T03:30:00.000Z"
+  },
+  {
+    "id": "84fe35427f7b20b8",
+    "title": "New Year's Eve live entertainment at Flare Bar",
+    "category": "concert",
+    "venue_id": "flare-bar-skycity-auckland",
+    "start_at": "2026-12-31T06:00:00.000Z",
+    "est_end_at": "2026-12-31T09:00:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "SkyCity Auckland",
+    "source_url": "https://skycityauckland.co.nz/whats-on/entertainment/new-years-eve/",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-25T21:46:30.721Z",
+    "dedupe_key": "new year s eve live entertainment at flare bar|flare-bar-skycity-auckland|2026-12-31T06:00:00.000Z"
+  },
+  {
+    "id": "95b0b87369606151",
+    "title": "Sky Tower New Year's Eve projection and lighting show",
+    "category": "show",
+    "venue_id": "sky-tower",
+    "start_at": "2026-12-31T08:00:00.000Z",
+    "est_end_at": "2026-12-31T10:30:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "SkyCity Auckland",
+    "source_url": "https://skycityauckland.co.nz/whats-on/entertainment/new-years-eve/",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-25T21:46:30.721Z",
+    "dedupe_key": "sky tower new year s eve projection and lighting show|sky-tower|2026-12-31T08:00:00.000Z"
+  },
+  {
+    "id": "e9404a412710c890",
+    "title": "Sky Tower midnight fireworks",
+    "category": "show",
+    "venue_id": "sky-tower",
+    "start_at": "2026-12-31T11:00:00.000Z",
+    "est_end_at": "2026-12-31T11:05:00.000Z",
+    "end_time_source": "reported",
+    "crowd_band": "unknown",
+    "source_name": "SkyCity Auckland",
+    "source_url": "https://skycityauckland.co.nz/whats-on/entertainment/new-years-eve/",
+    "confidence": 0.95,
+    "updated_at": "2026-12-25T21:46:30.721Z",
+    "dedupe_key": "sky tower midnight fireworks|sky-tower|2026-12-31T11:00:00.000Z"
   },
   {
     "id": "4f7bb6643bf78215",
@@ -101,7 +131,7 @@
     "source_name": "Auckland Thoroughbred Racing",
     "source_url": "https://www.aucklandracing.co.nz/racedays/new-years-day-races/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-25T09:42:34.596Z",
+    "updated_at": "2026-12-25T21:46:30.721Z",
     "dedupe_key": "skycity new year s day races|ellerslie-racecourse|2026-12-31T23:35:00.000Z"
   },
   {
@@ -116,7 +146,7 @@
     "source_name": "Auckland FC",
     "source_url": "https://aucklandfc.co.nz/tickets/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-25T09:42:34.596Z",
+    "updated_at": "2026-12-25T21:46:30.721Z",
     "dedupe_key": "auckland fc v adelaide united fc|go-media-stadium|2027-01-01T04:00:00.000Z"
   }
 ]

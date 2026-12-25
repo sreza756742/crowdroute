@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-12-25",
-    "rating": "busy",
-    "score": 7.95,
-    "top_event_ids": [
-      "fc8939d4baa7bec7",
-      "eb06bffaaf0cb0ba",
-      "2a240e4ee301c9f8"
-    ]
-  },
-  {
     "date": "2026-12-26",
     "rating": "quiet",
     "score": 0.9,
@@ -20,8 +10,10 @@
   {
     "date": "2026-12-27",
     "rating": "quiet",
-    "score": 1.01,
+    "score": 3.04,
     "top_event_ids": [
+      "6f79d43f02609f1a",
+      "0959be0ca8e644e8",
       "6ff334e3f7d8b867"
     ]
   },
@@ -45,19 +37,28 @@
   },
   {
     "date": "2026-12-31",
-    "rating": "quiet",
-    "score": 0.94,
+    "rating": "busy",
+    "score": 8.7,
     "top_event_ids": [
-      "fd11c1773b33b16c"
+      "84fe35427f7b20b8",
+      "fd11c1773b33b16c",
+      "95b0b87369606151"
     ]
   },
   {
     "date": "2027-01-01",
     "rating": "quiet",
-    "score": 1.91,
+    "score": 2.66,
     "top_event_ids": [
       "3f2a2adde62d3e42",
-      "4f7bb6643bf78215"
+      "4f7bb6643bf78215",
+      "e9404a412710c890"
     ]
+  },
+  {
+    "date": "2027-01-02",
+    "rating": "quiet",
+    "score": 0,
+    "top_event_ids": []
   }
 ]

@@ -968,5 +968,35 @@
     "area": "north",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "kennards-hire-community-oval-eden-park",
+    "name": "Kennards Hire Community Oval, Eden Park",
+    "address": "42 Reimers Avenue, Kingsland",
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "flare-bar-skycity-auckland",
+    "name": "Flare Bar, SkyCity Auckland",
+    "address": null,
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "sky-tower",
+    "name": "Sky Tower",
+    "address": null,
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
   }
 ]

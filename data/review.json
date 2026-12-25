@@ -4840,6 +4840,72 @@
     }
   },
   {
+    "source_name": "St Paul’s Auckland",
+    "source_url": "https://stpauls.org.nz/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Mandarin Christmas Day Service",
+      "category": "other",
+      "venue_name": "St Paul’s Auckland",
+      "venue_address": "28 Symonds Street, Grafton",
+      "area": "Auckland Central",
+      "start_date": "2026-12-25",
+      "start_time": "11:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "St Paul’s Auckland",
+      "source_url": "https://stpauls.org.nz/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Holy Trinity Cathedral",
+    "source_url": "https://www.holy-trinity.org.nz/upcoming",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Christmas Choral Eucharist",
+      "category": "other",
+      "venue_name": "Holy Trinity Cathedral",
+      "venue_address": "446 Parnell Road, Parnell",
+      "area": "Auckland Central",
+      "start_date": "2026-12-25",
+      "start_time": "10:00",
+      "end_date": "2026-12-25",
+      "end_time": "11:30",
+      "source_name": "Holy Trinity Cathedral",
+      "source_url": "https://www.holy-trinity.org.nz/upcoming",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "AucklandNZ",
+    "source_url": "https://www.aucklandnz.com/events/all-events/christmas-at-te-parenga",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Christmas at Te Parenga",
+      "category": "show",
+      "venue_name": "The Strand, Takapuna",
+      "venue_address": "The Strand, Takapuna",
+      "area": "North Auckland",
+      "start_date": "2026-12-25",
+      "start_time": "10:00",
+      "end_date": "2026-12-25",
+      "end_time": "10:30",
+      "source_name": "AucklandNZ",
+      "source_url": "https://www.aucklandnz.com/events/all-events/christmas-at-te-parenga",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Wet-weather venue: Takapuna War Memorial Hall, 7 The Strand."
+    }
+  },
+  {
     "source_name": "OurAuckland",
     "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/09/maungawhau-market/",
     "reason": "Start date outside the eight-day window",
