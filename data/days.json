@@ -46,13 +46,18 @@
   {
     "date": "2026-12-31",
     "rating": "quiet",
-    "score": 0,
-    "top_event_ids": []
+    "score": 0.94,
+    "top_event_ids": [
+      "fd11c1773b33b16c"
+    ]
   },
   {
     "date": "2027-01-01",
     "rating": "quiet",
-    "score": 0,
-    "top_event_ids": []
+    "score": 1.91,
+    "top_event_ids": [
+      "3f2a2adde62d3e42",
+      "4f7bb6643bf78215"
+    ]
   }
 ]

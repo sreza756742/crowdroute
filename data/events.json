@@ -11,7 +11,7 @@
     "source_name": "Holy Trinity Cathedral",
     "source_url": "https://www.holy-trinity.org.nz/upcoming",
     "confidence": 0.95,
-    "updated_at": "2026-12-24T21:45:47.702Z",
+    "updated_at": "2026-12-25T09:42:34.596Z",
     "dedupe_key": "christmas choral eucharist|holy-trinity-cathedral|2026-12-24T21:00:00.000Z"
   },
   {
@@ -26,7 +26,7 @@
     "source_name": "AucklandNZ",
     "source_url": "https://www.aucklandnz.com/events/all-events/christmas-at-te-parenga",
     "confidence": 0.95,
-    "updated_at": "2026-12-24T21:45:47.702Z",
+    "updated_at": "2026-12-25T09:42:34.596Z",
     "dedupe_key": "christmas at te parenga|the-strand-takapuna|2026-12-24T21:00:00.000Z"
   },
   {
@@ -41,7 +41,7 @@
     "source_name": "St Paul’s Auckland",
     "source_url": "https://stpauls.org.nz/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-24T21:45:47.702Z",
+    "updated_at": "2026-12-25T09:42:34.596Z",
     "dedupe_key": "mandarin christmas day service|st-paul-s-auckland|2026-12-24T22:00:00.000Z"
   },
   {
@@ -56,7 +56,7 @@
     "source_name": "Auckland Thoroughbred Racing",
     "source_url": "https://www.aucklandracing.co.nz/racedays/boxing-day-races/",
     "confidence": 0.95,
-    "updated_at": "2026-12-24T21:45:47.702Z",
+    "updated_at": "2026-12-25T09:42:34.596Z",
     "dedupe_key": "skycity boxing day races|ellerslie-racecourse|2026-12-25T23:30:00.000Z"
   },
   {
@@ -71,7 +71,52 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/day-we-ran/199455",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-24T21:45:47.702Z",
+    "updated_at": "2026-12-25T09:42:34.596Z",
     "dedupe_key": "day we ran|the-tuning-fork|2026-12-27T06:30:00.000Z"
+  },
+  {
+    "id": "fd11c1773b33b16c",
+    "title": "Mānava Midnight",
+    "category": "festival",
+    "venue_id": "aotea-square",
+    "start_at": "2026-12-31T03:30:00.000Z",
+    "est_end_at": "2026-12-31T12:00:00.000Z",
+    "end_time_source": "reported",
+    "crowd_band": "unknown",
+    "source_name": "Auckland Live",
+    "source_url": "https://www.aucklandlive.co.nz/faq-manava-midnight",
+    "confidence": 0.95,
+    "updated_at": "2026-12-25T09:42:34.596Z",
+    "dedupe_key": "ma nava midnight|aotea-square|2026-12-31T03:30:00.000Z"
+  },
+  {
+    "id": "4f7bb6643bf78215",
+    "title": "SkyCity New Year's Day Races",
+    "category": "racing",
+    "venue_id": "ellerslie-racecourse",
+    "start_at": "2026-12-31T23:35:00.000Z",
+    "est_end_at": "2027-01-01T04:35:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Auckland Thoroughbred Racing",
+    "source_url": "https://www.aucklandracing.co.nz/racedays/new-years-day-races/",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-25T09:42:34.596Z",
+    "dedupe_key": "skycity new year s day races|ellerslie-racecourse|2026-12-31T23:35:00.000Z"
+  },
+  {
+    "id": "3f2a2adde62d3e42",
+    "title": "Auckland FC v Adelaide United FC",
+    "category": "sport",
+    "venue_id": "go-media-stadium",
+    "start_at": "2027-01-01T04:00:00.000Z",
+    "est_end_at": "2027-01-01T07:00:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "Auckland FC",
+    "source_url": "https://aucklandfc.co.nz/tickets/",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-25T09:42:34.596Z",
+    "dedupe_key": "auckland fc v adelaide united fc|go-media-stadium|2027-01-01T04:00:00.000Z"
   }
 ]
