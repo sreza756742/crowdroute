@@ -998,5 +998,15 @@
     "area": "central",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "manuka-doctor-arena",
+    "name": "Manuka Doctor Arena",
+    "address": "1 Tennis Lane, Parnell",
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
   }
 ]

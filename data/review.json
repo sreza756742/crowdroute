@@ -4950,6 +4950,28 @@
     }
   },
   {
+    "source_name": "Auckland Thoroughbred Racing",
+    "source_url": "https://www.aucklandracing.co.nz/racedays/boxing-day-races/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "SkyCity Boxing Day Races",
+      "category": "racing",
+      "venue_name": "Ellerslie Racecourse",
+      "venue_address": "",
+      "area": "Auckland Central",
+      "start_date": "2026-12-26",
+      "start_time": "12:30",
+      "end_date": "2026-12-26",
+      "end_time": "20:00",
+      "source_name": "Auckland Thoroughbred Racing",
+      "source_url": "https://www.aucklandracing.co.nz/racedays/boxing-day-races/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Gates open at 11am. First race and finish times are approximate."
+    }
+  },
+  {
     "source_name": "Highlife",
     "source_url": "https://highlifenye.co.nz/",
     "reason": "Unknown venue",
