@@ -4972,6 +4972,72 @@
     }
   },
   {
+    "source_name": "Moshtix",
+    "source_url": "https://www.moshtix.co.nz/v2/event/day-we-ran/199455",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Day We Ran",
+      "category": "concert",
+      "venue_name": "The Tuning Fork",
+      "venue_address": "42–80 Mahuhu Crescent, Parnell",
+      "area": "Auckland Central",
+      "start_date": "2026-12-27",
+      "start_time": "19:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Moshtix",
+      "source_url": "https://www.moshtix.co.nz/v2/event/day-we-ran/199455",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Eden Park",
+    "source_url": "https://edenpark.co.nz/events/auckland-v-northern-districts-sunday-27-december-2026/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Auckland Hearts v Northern Brave",
+      "category": "sport",
+      "venue_name": "Kennards Hire Community Oval, Eden Park",
+      "venue_address": "42 Reimers Avenue, Kingsland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-27",
+      "start_time": "12:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Eden Park",
+      "source_url": "https://edenpark.co.nz/events/auckland-v-northern-districts-sunday-27-december-2026/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "Eden Park",
+    "source_url": "https://edenpark.co.nz/events/auckland-v-northern-districts-sunday-27-december-2026/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Auckland Aces v Northern Brave",
+      "category": "sport",
+      "venue_name": "Kennards Hire Community Oval, Eden Park",
+      "venue_address": "42 Reimers Avenue, Kingsland",
+      "area": "Auckland Central",
+      "start_date": "2026-12-27",
+      "start_time": "16:15",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Eden Park",
+      "source_url": "https://edenpark.co.nz/events/auckland-v-northern-districts-sunday-27-december-2026/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Highlife",
     "source_url": "https://highlifenye.co.nz/",
     "reason": "Unknown venue",
