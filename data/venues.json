@@ -1018,5 +1018,15 @@
     "area": "central",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "auckland-harbour-bridge",
+    "name": "Auckland Harbour Bridge",
+    "address": "119 State Highway 1, Westhaven",
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
   }
 ]

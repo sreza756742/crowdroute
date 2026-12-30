@@ -11,7 +11,7 @@
     "source_name": "Harness Racing New Zealand",
     "source_url": "https://infohorse.hrnz.co.nz/datahrs/programmes/2026123102pg-01.htm",
     "confidence": 0.95,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "new year s eve premier race day auckland cup national trot and golden gait|alexandra-park|2026-12-31T02:00:00.000Z"
   },
   {
@@ -26,7 +26,7 @@
     "source_name": "Auckland Live",
     "source_url": "https://www.aucklandlive.co.nz/faq-manava-midnight",
     "confidence": 0.95,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "ma nava midnight|aotea-square|2026-12-31T03:30:00.000Z"
   },
   {
@@ -41,7 +41,7 @@
     "source_name": "SkyCity Auckland",
     "source_url": "https://skycityauckland.co.nz/whats-on/entertainment/new-years-eve/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "new year s eve live entertainment at flare bar|flare-bar-skycity-auckland|2026-12-31T06:00:00.000Z"
   },
   {
@@ -56,8 +56,38 @@
     "source_name": "SkyCity Auckland",
     "source_url": "https://skycityauckland.co.nz/whats-on/entertainment/new-years-eve/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "sky tower new year s eve projection and lighting show|sky-tower|2026-12-31T08:00:00.000Z"
+  },
+  {
+    "id": "4235085bf974fc29",
+    "title": "Vector Lights – New Year's Eve pre-lighting",
+    "category": "show",
+    "venue_id": "auckland-harbour-bridge",
+    "start_at": "2026-12-31T08:00:00.000Z",
+    "est_end_at": "2026-12-31T10:30:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-30T22:36:08.620Z",
+    "dedupe_key": "vector lights new year s eve pre lighting|auckland-harbour-bridge|2026-12-31T08:00:00.000Z"
+  },
+  {
+    "id": "6e311bdd86137dcb",
+    "title": "Vector Lights – Midnight moment",
+    "category": "show",
+    "venue_id": "auckland-harbour-bridge",
+    "start_at": "2026-12-31T10:59:00.000Z",
+    "est_end_at": "2026-12-31T13:29:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-30T22:36:08.620Z",
+    "dedupe_key": "vector lights midnight moment|auckland-harbour-bridge|2026-12-31T10:59:00.000Z"
   },
   {
     "id": "e9404a412710c890",
@@ -71,8 +101,68 @@
     "source_name": "SkyCity Auckland",
     "source_url": "https://skycityauckland.co.nz/whats-on/entertainment/new-years-eve/",
     "confidence": 0.95,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "sky tower midnight fireworks|sky-tower|2026-12-31T11:00:00.000Z"
+  },
+  {
+    "id": "58c86b0e98112f04",
+    "title": "Vector Lights – Midnight moment replay",
+    "category": "show",
+    "venue_id": "auckland-harbour-bridge",
+    "start_at": "2026-12-31T11:15:00.000Z",
+    "est_end_at": "2026-12-31T13:45:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-30T22:36:08.620Z",
+    "dedupe_key": "vector lights midnight moment replay|auckland-harbour-bridge|2026-12-31T11:15:00.000Z"
+  },
+  {
+    "id": "6d55ecdd314bd4fb",
+    "title": "Vector Lights – Midnight moment replay",
+    "category": "show",
+    "venue_id": "auckland-harbour-bridge",
+    "start_at": "2026-12-31T11:30:00.000Z",
+    "est_end_at": "2026-12-31T14:00:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-30T22:36:08.620Z",
+    "dedupe_key": "vector lights midnight moment replay|auckland-harbour-bridge|2026-12-31T11:30:00.000Z"
+  },
+  {
+    "id": "a3baf2610a1c77a7",
+    "title": "Vector Lights – Midnight moment replay",
+    "category": "show",
+    "venue_id": "auckland-harbour-bridge",
+    "start_at": "2026-12-31T11:45:00.000Z",
+    "est_end_at": "2026-12-31T14:15:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-30T22:36:08.620Z",
+    "dedupe_key": "vector lights midnight moment replay|auckland-harbour-bridge|2026-12-31T11:45:00.000Z"
+  },
+  {
+    "id": "193f4fb095662cea",
+    "title": "Vector Lights – Midnight moment replay",
+    "category": "show",
+    "venue_id": "auckland-harbour-bridge",
+    "start_at": "2026-12-31T12:00:00.000Z",
+    "est_end_at": "2026-12-31T14:30:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-30T22:36:08.620Z",
+    "dedupe_key": "vector lights midnight moment replay|auckland-harbour-bridge|2026-12-31T12:00:00.000Z"
   },
   {
     "id": "4f7bb6643bf78215",
@@ -86,7 +176,7 @@
     "source_name": "Auckland Thoroughbred Racing",
     "source_url": "https://www.aucklandracing.co.nz/racedays/new-years-day-races/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "skycity new year s day races|ellerslie-racecourse|2026-12-31T23:35:00.000Z"
   },
   {
@@ -101,7 +191,7 @@
     "source_name": "Auckland FC",
     "source_url": "https://aucklandfc.co.nz/tickets/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "auckland fc v adelaide united fc|go-media-stadium|2027-01-01T04:00:00.000Z"
   },
   {
@@ -116,7 +206,7 @@
     "source_name": "ASB Classic (Flicket)",
     "source_url": "https://asbclassic.flicket.co.nz/events/2d090961-0d95-48cd-9d3c-5edccb61bae7/reservation",
     "confidence": 0.95,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "asb classic serve open day women s qualifying|manuka-doctor-arena|2027-01-02T21:30:00.000Z"
   },
   {
@@ -131,7 +221,7 @@
     "source_name": "Ticketmaster NZ",
     "source_url": "https://www.ticketmaster.co.nz/bnz-breakers-v-perth-wildcats-auckland-03-01-2027/event/2400651AED0E2E85",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "bnz breakers v perth wildcats|spark-arena|2027-01-03T04:00:00.000Z"
   },
   {
@@ -146,7 +236,7 @@
     "source_name": "ASB Classic",
     "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "asb classic women s week day session|manuka-doctor-arena|2027-01-03T22:00:00.000Z"
   },
   {
@@ -161,7 +251,7 @@
     "source_name": "Eden Park",
     "source_url": "https://edenpark.co.nz/events/hearts-aces-double-header-monday-4-january-2027/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "auckland hearts v central hinds|kennards-hire-community-oval-eden-park|2027-01-03T23:40:00.000Z"
   },
   {
@@ -176,7 +266,7 @@
     "source_name": "Eden Park",
     "source_url": "https://edenpark.co.nz/events/hearts-aces-double-header-monday-4-january-2027/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "auckland aces v central stags|kennards-hire-community-oval-eden-park|2027-01-04T03:25:00.000Z"
   },
   {
@@ -191,7 +281,7 @@
     "source_name": "ASB Classic",
     "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "asb classic women s week night session|manuka-doctor-arena|2027-01-04T04:30:00.000Z"
   },
   {
@@ -206,7 +296,7 @@
     "source_name": "ASB Classic",
     "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "asb classic women s week day session|manuka-doctor-arena|2027-01-04T22:00:00.000Z"
   },
   {
@@ -221,7 +311,7 @@
     "source_name": "ASB Classic",
     "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "asb classic women s week night session|manuka-doctor-arena|2027-01-05T04:30:00.000Z"
   },
   {
@@ -236,7 +326,7 @@
     "source_name": "ASB Classic",
     "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "asb classic women s week day session|manuka-doctor-arena|2027-01-05T22:00:00.000Z"
   },
   {
@@ -251,7 +341,37 @@
     "source_name": "ASB Classic",
     "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
     "confidence": 0.8999999999999999,
-    "updated_at": "2026-12-30T10:08:34.892Z",
+    "updated_at": "2026-12-30T22:36:08.620Z",
     "dedupe_key": "asb classic women s week night session|manuka-doctor-arena|2027-01-06T04:30:00.000Z"
+  },
+  {
+    "id": "4392515dfed4f6ef",
+    "title": "ASB Classic Women's Week – Day Session",
+    "category": "sport",
+    "venue_id": "manuka-doctor-arena",
+    "start_at": "2027-01-06T22:00:00.000Z",
+    "est_end_at": "2027-01-07T01:00:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "ASB Classic",
+    "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-30T22:36:08.620Z",
+    "dedupe_key": "asb classic women s week day session|manuka-doctor-arena|2027-01-06T22:00:00.000Z"
+  },
+  {
+    "id": "6d8e4612d3456936",
+    "title": "ASB Classic Women's Week – Night Session",
+    "category": "sport",
+    "venue_id": "manuka-doctor-arena",
+    "start_at": "2027-01-07T04:30:00.000Z",
+    "est_end_at": "2027-01-07T07:30:00.000Z",
+    "end_time_source": "estimated",
+    "crowd_band": "unknown",
+    "source_name": "ASB Classic",
+    "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
+    "confidence": 0.8999999999999999,
+    "updated_at": "2026-12-30T22:36:08.620Z",
+    "dedupe_key": "asb classic women s week night session|manuka-doctor-arena|2027-01-07T04:30:00.000Z"
   }
 ]
