@@ -1028,5 +1028,15 @@
     "area": "central",
     "capacity": null,
     "notes": "Imported from the Driver-Data Google Sheet."
+  },
+  {
+    "id": "lilyworld-at-go-media-stadium",
+    "name": "Lilyworld at Go Media Stadium",
+    "address": "2 Beasley Avenue, Penrose",
+    "lat": null,
+    "lng": null,
+    "area": "central",
+    "capacity": null,
+    "notes": "Imported from the Driver-Data Google Sheet."
   }
 ]

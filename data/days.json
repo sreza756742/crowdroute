@@ -1,15 +1,5 @@
 [
   {
-    "date": "2026-12-31",
-    "rating": "very_busy",
-    "score": 20.7,
-    "top_event_ids": [
-      "84fe35427f7b20b8",
-      "fd11c1773b33b16c",
-      "c995bf295e0ec7c7"
-    ]
-  },
-  {
     "date": "2027-01-01",
     "rating": "busy",
     "score": 14.66,
@@ -69,6 +59,16 @@
     "top_event_ids": [
       "4392515dfed4f6ef",
       "6d8e4612d3456936"
+    ]
+  },
+  {
+    "date": "2027-01-08",
+    "rating": "very_busy",
+    "score": 35.85,
+    "top_event_ids": [
+      "2a4b37da056aa3ad",
+      "753d6d42d7b0868a",
+      "9c594d9d60d3aaec"
     ]
   }
 ]

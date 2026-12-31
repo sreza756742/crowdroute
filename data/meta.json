@@ -1,8 +1,8 @@
 {
-  "last_successful_run_at": "2026-12-31T09:59:51.549Z",
+  "last_successful_run_at": "2026-12-31T22:27:00.445Z",
   "source_counts": {
-    "Driver-Data Google Sheet": 256
+    "Driver-Data Google Sheet": 268
   },
-  "run_id": "61fc5c9f-532f-4a44-9126-14619bf0a6af",
+  "run_id": "6aa43473-d1aa-4859-8432-da128b61d577",
   "schema_version": 1
 }
