@@ -5016,6 +5016,50 @@
     }
   },
   {
+    "source_name": "Auckland Thoroughbred Racing",
+    "source_url": "https://www.aucklandracing.co.nz/racedays/new-years-day-races/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "SkyCity New Year's Day Races",
+      "category": "racing",
+      "venue_name": "Ellerslie Racecourse",
+      "venue_address": "100 Ascot Avenue",
+      "area": "Auckland Central",
+      "start_date": "2027-01-01",
+      "start_time": "12:35",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Auckland Thoroughbred Racing",
+      "source_url": "https://www.aucklandracing.co.nz/racedays/new-years-day-races/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": "Gates open at 11:30am. First race time is approximate."
+    }
+  },
+  {
+    "source_name": "Auckland FC",
+    "source_url": "https://aucklandfc.co.nz/tickets/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Auckland FC v Adelaide United FC",
+      "category": "sport",
+      "venue_name": "Go Media Stadium",
+      "venue_address": "2 Beasley Avenue, Penrose",
+      "area": "Auckland Central",
+      "start_date": "2027-01-01",
+      "start_time": "17:00",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "Auckland FC",
+      "source_url": "https://aucklandfc.co.nz/tickets/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Eden Park",
     "source_url": "https://edenpark.co.nz/events/auckland-v-northern-districts-sunday-27-december-2026/",
     "reason": "Start date outside the eight-day window",
@@ -5104,6 +5148,28 @@
     }
   },
   {
+    "source_name": "SkyCity Auckland",
+    "source_url": "https://skycityauckland.co.nz/whats-on/entertainment/new-years-eve/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Sky Tower midnight fireworks",
+      "category": "show",
+      "venue_name": "Sky Tower",
+      "venue_address": "",
+      "area": "Auckland Central",
+      "start_date": "2027-01-01",
+      "start_time": "00:00",
+      "end_date": "2027-01-01",
+      "end_time": "00:05",
+      "source_name": "SkyCity Auckland",
+      "source_url": "https://skycityauckland.co.nz/whats-on/entertainment/new-years-eve/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
     "source_name": "Highlife",
     "source_url": "https://highlifenye.co.nz/",
     "reason": "Unknown venue",
@@ -5182,6 +5248,94 @@
       "area": "Auckland Central",
       "start_date": "2026-12-31",
       "start_time": "23:59",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Vector Lights – Midnight moment replay",
+      "category": "show",
+      "venue_name": "Auckland Harbour Bridge",
+      "venue_address": "119 State Highway 1, Westhaven",
+      "area": "Auckland Central",
+      "start_date": "2027-01-01",
+      "start_time": "00:15",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Vector Lights – Midnight moment replay",
+      "category": "show",
+      "venue_name": "Auckland Harbour Bridge",
+      "venue_address": "119 State Highway 1, Westhaven",
+      "area": "Auckland Central",
+      "start_date": "2027-01-01",
+      "start_time": "00:30",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Vector Lights – Midnight moment replay",
+      "category": "show",
+      "venue_name": "Auckland Harbour Bridge",
+      "venue_address": "119 State Highway 1, Westhaven",
+      "area": "Auckland Central",
+      "start_date": "2027-01-01",
+      "start_time": "00:45",
+      "end_date": "",
+      "end_time": "",
+      "source_name": "OurAuckland",
+      "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+      "crowd_band": "",
+      "status": "publish",
+      "notes": ""
+    }
+  },
+  {
+    "source_name": "OurAuckland",
+    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
+    "reason": "Start date outside the eight-day window",
+    "raw": {
+      "event_id": "",
+      "title": "Vector Lights – Midnight moment replay",
+      "category": "show",
+      "venue_name": "Auckland Harbour Bridge",
+      "venue_address": "119 State Highway 1, Westhaven",
+      "area": "Auckland Central",
+      "start_date": "2027-01-01",
+      "start_time": "01:00",
       "end_date": "",
       "end_time": "",
       "source_name": "OurAuckland",

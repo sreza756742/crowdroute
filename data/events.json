@@ -1,110 +1,5 @@
 [
   {
-    "id": "e9404a412710c890",
-    "title": "Sky Tower midnight fireworks",
-    "category": "show",
-    "venue_id": "sky-tower",
-    "start_at": "2026-12-31T11:00:00.000Z",
-    "est_end_at": "2026-12-31T11:05:00.000Z",
-    "end_time_source": "reported",
-    "crowd_band": "unknown",
-    "source_name": "SkyCity Auckland",
-    "source_url": "https://skycityauckland.co.nz/whats-on/entertainment/new-years-eve/",
-    "confidence": 0.95,
-    "updated_at": "2027-01-01T10:30:06.882Z",
-    "dedupe_key": "sky tower midnight fireworks|sky-tower|2026-12-31T11:00:00.000Z"
-  },
-  {
-    "id": "58c86b0e98112f04",
-    "title": "Vector Lights – Midnight moment replay",
-    "category": "show",
-    "venue_id": "auckland-harbour-bridge",
-    "start_at": "2026-12-31T11:15:00.000Z",
-    "est_end_at": "2026-12-31T13:45:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "OurAuckland",
-    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
-    "dedupe_key": "vector lights midnight moment replay|auckland-harbour-bridge|2026-12-31T11:15:00.000Z"
-  },
-  {
-    "id": "6d55ecdd314bd4fb",
-    "title": "Vector Lights – Midnight moment replay",
-    "category": "show",
-    "venue_id": "auckland-harbour-bridge",
-    "start_at": "2026-12-31T11:30:00.000Z",
-    "est_end_at": "2026-12-31T14:00:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "OurAuckland",
-    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
-    "dedupe_key": "vector lights midnight moment replay|auckland-harbour-bridge|2026-12-31T11:30:00.000Z"
-  },
-  {
-    "id": "a3baf2610a1c77a7",
-    "title": "Vector Lights – Midnight moment replay",
-    "category": "show",
-    "venue_id": "auckland-harbour-bridge",
-    "start_at": "2026-12-31T11:45:00.000Z",
-    "est_end_at": "2026-12-31T14:15:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "OurAuckland",
-    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
-    "dedupe_key": "vector lights midnight moment replay|auckland-harbour-bridge|2026-12-31T11:45:00.000Z"
-  },
-  {
-    "id": "193f4fb095662cea",
-    "title": "Vector Lights – Midnight moment replay",
-    "category": "show",
-    "venue_id": "auckland-harbour-bridge",
-    "start_at": "2026-12-31T12:00:00.000Z",
-    "est_end_at": "2026-12-31T14:30:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "OurAuckland",
-    "source_url": "https://ourauckland.aucklandcouncil.govt.nz/events/2026/12/vector-lights-celebrates-new-year-s-eve-2026/",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
-    "dedupe_key": "vector lights midnight moment replay|auckland-harbour-bridge|2026-12-31T12:00:00.000Z"
-  },
-  {
-    "id": "4f7bb6643bf78215",
-    "title": "SkyCity New Year's Day Races",
-    "category": "racing",
-    "venue_id": "ellerslie-racecourse",
-    "start_at": "2026-12-31T23:35:00.000Z",
-    "est_end_at": "2027-01-01T04:35:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "Auckland Thoroughbred Racing",
-    "source_url": "https://www.aucklandracing.co.nz/racedays/new-years-day-races/",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
-    "dedupe_key": "skycity new year s day races|ellerslie-racecourse|2026-12-31T23:35:00.000Z"
-  },
-  {
-    "id": "3f2a2adde62d3e42",
-    "title": "Auckland FC v Adelaide United FC",
-    "category": "sport",
-    "venue_id": "go-media-stadium",
-    "start_at": "2027-01-01T04:00:00.000Z",
-    "est_end_at": "2027-01-01T07:00:00.000Z",
-    "end_time_source": "estimated",
-    "crowd_band": "unknown",
-    "source_name": "Auckland FC",
-    "source_url": "https://aucklandfc.co.nz/tickets/",
-    "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
-    "dedupe_key": "auckland fc v adelaide united fc|go-media-stadium|2027-01-01T04:00:00.000Z"
-  },
-  {
     "id": "82f90d8e6969fe89",
     "title": "ASB Classic Serve Open Day – Women's Qualifying",
     "category": "sport",
@@ -116,7 +11,7 @@
     "source_name": "ASB Classic (Flicket)",
     "source_url": "https://asbclassic.flicket.co.nz/events/2d090961-0d95-48cd-9d3c-5edccb61bae7/reservation",
     "confidence": 0.95,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "asb classic serve open day women s qualifying|manuka-doctor-arena|2027-01-02T21:30:00.000Z"
   },
   {
@@ -131,7 +26,7 @@
     "source_name": "Ticketmaster NZ",
     "source_url": "https://www.ticketmaster.co.nz/bnz-breakers-v-perth-wildcats-auckland-03-01-2027/event/2400651AED0E2E85",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "bnz breakers v perth wildcats|spark-arena|2027-01-03T04:00:00.000Z"
   },
   {
@@ -146,7 +41,7 @@
     "source_name": "ASB Classic",
     "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "asb classic women s week day session|manuka-doctor-arena|2027-01-03T22:00:00.000Z"
   },
   {
@@ -161,7 +56,7 @@
     "source_name": "Eden Park",
     "source_url": "https://edenpark.co.nz/events/hearts-aces-double-header-monday-4-january-2027/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "auckland hearts v central hinds|kennards-hire-community-oval-eden-park|2027-01-03T23:40:00.000Z"
   },
   {
@@ -176,7 +71,7 @@
     "source_name": "Eden Park",
     "source_url": "https://edenpark.co.nz/events/hearts-aces-double-header-monday-4-january-2027/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "auckland aces v central stags|kennards-hire-community-oval-eden-park|2027-01-04T03:25:00.000Z"
   },
   {
@@ -191,7 +86,7 @@
     "source_name": "ASB Classic",
     "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "asb classic women s week night session|manuka-doctor-arena|2027-01-04T04:30:00.000Z"
   },
   {
@@ -206,7 +101,7 @@
     "source_name": "ASB Classic",
     "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "asb classic women s week day session|manuka-doctor-arena|2027-01-04T22:00:00.000Z"
   },
   {
@@ -221,7 +116,7 @@
     "source_name": "ASB Classic",
     "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "asb classic women s week night session|manuka-doctor-arena|2027-01-05T04:30:00.000Z"
   },
   {
@@ -236,7 +131,7 @@
     "source_name": "ASB Classic",
     "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "asb classic women s week day session|manuka-doctor-arena|2027-01-05T22:00:00.000Z"
   },
   {
@@ -251,7 +146,7 @@
     "source_name": "ASB Classic",
     "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "asb classic women s week night session|manuka-doctor-arena|2027-01-06T04:30:00.000Z"
   },
   {
@@ -266,7 +161,7 @@
     "source_name": "ASB Classic",
     "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "asb classic women s week day session|manuka-doctor-arena|2027-01-06T22:00:00.000Z"
   },
   {
@@ -281,7 +176,7 @@
     "source_name": "ASB Classic",
     "source_url": "https://www.asbclassic.co.nz/en/information/frequently-asked-questions",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "asb classic women s week night session|manuka-doctor-arena|2027-01-07T04:30:00.000Z"
   },
   {
@@ -296,7 +191,7 @@
     "source_name": "Lilyworld",
     "source_url": "https://lilyworld.co.nz/megaland-2027",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "megaland|lilyworld-at-go-media-stadium|2027-01-07T20:00:00.000Z"
   },
   {
@@ -311,7 +206,7 @@
     "source_name": "Lilyworld",
     "source_url": "https://lilyworld.co.nz/megaland-2027",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "megaland|lilyworld-at-go-media-stadium|2027-01-07T21:00:00.000Z"
   },
   {
@@ -326,7 +221,7 @@
     "source_name": "Lilyworld",
     "source_url": "https://lilyworld.co.nz/megaland-2027",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "megaland|lilyworld-at-go-media-stadium|2027-01-07T22:00:00.000Z"
   },
   {
@@ -341,7 +236,7 @@
     "source_name": "Auckland Live",
     "source_url": "https://www.aucklandlive.co.nz/show/the-snow-fairy",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "the snow fairy|bruce-mason-centre|2027-01-07T22:00:00.000Z"
   },
   {
@@ -356,7 +251,7 @@
     "source_name": "Lilyworld",
     "source_url": "https://lilyworld.co.nz/megaland-2027",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "megaland|lilyworld-at-go-media-stadium|2027-01-07T23:00:00.000Z"
   },
   {
@@ -371,7 +266,7 @@
     "source_name": "Coney Stanley Events",
     "source_url": "https://www.coneystanleyevents.co.nz/tennis/asb_womens_classic/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "asb classic women s week day session|manuka-doctor-arena|2027-01-08T00:00:00.000Z"
   },
   {
@@ -386,7 +281,7 @@
     "source_name": "Lilyworld",
     "source_url": "https://lilyworld.co.nz/megaland-2027",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "megaland|lilyworld-at-go-media-stadium|2027-01-08T02:00:00.000Z"
   },
   {
@@ -401,7 +296,7 @@
     "source_name": "Lilyworld",
     "source_url": "https://lilyworld.co.nz/megaland-2027",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "megaland|lilyworld-at-go-media-stadium|2027-01-08T03:00:00.000Z"
   },
   {
@@ -416,7 +311,7 @@
     "source_name": "Lilyworld",
     "source_url": "https://lilyworld.co.nz/megaland-2027",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "megaland|lilyworld-at-go-media-stadium|2027-01-08T04:00:00.000Z"
   },
   {
@@ -431,7 +326,7 @@
     "source_name": "Coney Stanley Events",
     "source_url": "https://www.coneystanleyevents.co.nz/tennis/asb_womens_classic/",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "asb classic women s week night session|manuka-doctor-arena|2027-01-08T04:30:00.000Z"
   },
   {
@@ -446,7 +341,7 @@
     "source_name": "Lilyworld",
     "source_url": "https://lilyworld.co.nz/megaland-2027",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "megaland|lilyworld-at-go-media-stadium|2027-01-08T05:00:00.000Z"
   },
   {
@@ -461,7 +356,7 @@
     "source_name": "Spark Arena",
     "source_url": "https://www.sparkarena.co.nz/all-events/bnz-breakers-tickets-ae1464427",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "bnz breakers v illawarra hawks|spark-arena|2027-01-08T06:30:00.000Z"
   },
   {
@@ -476,7 +371,7 @@
     "source_name": "Moshtix",
     "source_url": "https://www.moshtix.co.nz/v2/event/after-fall-asleep-in-the-sun-tour/200460",
     "confidence": 0.8999999999999999,
-    "updated_at": "2027-01-01T10:30:06.882Z",
+    "updated_at": "2027-01-01T22:30:51.909Z",
     "dedupe_key": "after fall asleep in the sun tour|the-tuning-fork|2027-01-08T07:00:00.000Z"
   }
 ]
